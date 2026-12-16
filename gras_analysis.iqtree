@@ -1,0 +1,1732 @@
+IQ-TREE 3.1.2 built May  7 2026
+
+Input file name: secuencias_alineadas.faa-gb2.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 539765
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 397 sequences with 132 amino-acid sites
+Number of constant sites: 0 (= 0% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 0 (= 0% of all sites)
+Number of parsimony informative sites: 131
+Number of distinct site patterns: 132
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.5722
+
+ Category  Relative_rate  Proportion
+  1         0.2363         0.2500
+  2         0.6001         0.2500
+  3         1.0544         0.2500
+  4         2.1092         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -38989.3948 (s.e. 1527.9589)
+Unconstrained log-likelihood (without tree): -644.5299
+Number of free parameters (#branches + #model parameters): 792
+Akaike information criterion (AIC) score: 79562.7897
+Corrected Akaike information criterion (AICc) score: 1335674.7897
+Bayesian information criterion (BIC) score: 81845.9688
+
+**************************** WARNING ****************************
+Number of parameters (K, model parameters and branch lengths): 792
+Sample size (n, alignment length): 132
+
+Given that K>=n, the parameter estimates might be inaccurate.
+Thus, phylogenetic estimates should be interpreted with caution.
+
+Ideally, it is desirable that n >> K. When selecting optimal models,
+1. use AIC or BIC if n > 40K;
+2. use AICc or BIC if 40K >= n > K;
+3. be extremely cautious if n <= K
+
+To improve the situation (3), consider the following options:
+  1. Increase the sample size (n)
+  2. Decrease the number of parameters (K) to be estimated. If
+     possible:
+     a. Remove the least important sequences from the alignment
+     b. Specify some of the parameter values for the substitution
+        model (e.g., the nucleotide or amino acid frequencies)
+     c. Specify some of the parameter values for the rates-across-
+        sites model (e.g., the shape parameter for the discrete
+        Gamma distribution, the proportion of invariable sites, or
+        the rates of change for different rate categories under
+        the FreeRate model)
+
+Reference:
+Burnham KR, Anderson DR (2002). Model Selection and Multimodel
+Inference: A Practical Information-Theoretic Approach. Springer,
+New York.
+************************ END OF WARNING ***********************
+
+Total tree length (sum of branch lengths): 68.7821
+Sum of internal branch lengths: 29.8037 (43.3307% of tree length)
+
+WARNING: 32 near-zero internal branches (<0.0076) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'AMBTR_LOC18421496_OG-RAD1-2' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++--AMBTR_LOC18421496_OG-RAD1-2
+|
+|                                                   +-------AMBTR_LOC18421842_OG-SCL32-1
+|                                                +--| (91/99)
+|                                                |  |     +---AT3G49950_OG-SCL32-1
+|                                                |  |  +--| (64.6/95)
+|                                                |  |  |  |     +--Cc07_g06890_OG-SCL32-1
+|                                                |  |  |  |  +--| (65.4/100)
+|                                                |  |  |  |  |  +--VITVI_LOC100252691_OG-SCL32-1
+|                                                |  |  |  +--| (87.1/99)
+|                                                |  |  |     +--Tc01_g006290_OG-SCL32-1
+|                                                |  +--| (93.6/94)
+|                                                |     |        +--Ma10_g11650_OG-SCL32-1
+|                                                |     |     +--| (4.5/92)
+|                                                |     |     |  +--Ma06_g18350_OG-SCL32-1
+|                                                |     |  +--| (84.3/100)
+|                                                |     |  |  +--Ma06_g09430_OG-SCL32-1
+|                                                |     +--| (94.1/99)
+|                                                |        |     +--Os07g40020_OG-SCL32-1
+|                                                |        |  +--| (21.2/58)
+|                                                |        |  |  +--PHODA_LOC103695866_OG-SCL32-1
+|                                                |        +--| (87.9/92)
+|                                                |           +--PHODA_LOC103705332_OG-SCL32-1
+|                                        +-------| (98.9/99)
+|                                        |       |  +--AMBTR_LOC18440973_OG-SCL32-2
+|                                        |       +--| (83.3/99)
+|                                        |          |        +**Cc05_g05360_OG-SCL32-2
+|                                        |          |     +--| (98.1/100)
+|                                        |          |     |  +**Cc07_g10300_OG-SCL32-2
+|                                        |          |  +--| (91.9/100)
+|                                        |          |  |  |  +--Tc02_g014350_OG-SCL32-2
+|                                        |          |  |  +--| (70.8/100)
+|                                        |          |  |     +--VITVI_LOC100248290_OG-SCL32-2
+|                                        |          +--| (89.3/100)
+|                                        |             |  +--Ma06_g25650_OG-SCL32-2
+|                                        |             +--| (97.5/100)
+|                                        |                |  +------Os05g42130_OG-SCL32-2
+|                                        |                +--| (75.3/100)
+|                                        |                   +--PHODA_LOC103723876_OG-SCL32-2
+|                                     +--| (74.8/94)
+|                                     |  |               +-----AMBTR_LOC18439455_OG-NSP1
+|                                     |  +---------------| (100/100)
+|                                     |                  |           +-----AT3G13840_OG-NSP1
+|                                     |                  |        +--| (10.4/94)
+|                                     |                  |        |  |  +--Tc00_g013310_OG-NSP1
+|                                     |                  |        |  +--| (90.5/96)
+|                                     |                  |        |     +--VITVI_LOC100261706_OG-NSP1
+|                                     |                  |     +--| (95.2/96)
+|                                     |                  |     |  +--Cc04_g01330_OG-NSP1
+|                                     |                  +-----| (97.2/100)
+|                                     |                        |  +--Ma10_g17600_OG-NSP1
+|                                     |                        +--| (92.9/100)
+|                                     |                           |  +-----Os03g29480_OG-NSP1
+|                                     |                           +--| (48.4/99)
+|                                     |                              |  +--PHODA_LOC103712559_OG-NSP1
+|                                     |                              +--| (81.2/100)
+|                                     |                                 +--PHODA_LOC103716290_OG-NSP1
+|                            +--------| (100/100)
+|                            |        |      +------AMBTR_LOC18430893_OG-SHR-1
+|                            |        |   +--| (79.8/95)
+|                            |        |   |  |     +--AT4G37650_SHR__OG-SHR-1
+|                            |        |   |  |  +--| (85.4/100)
+|                            |        |   |  |  |  |  +--Cc07_g07090_OG-SHR-1
+|                            |        |   |  |  |  +--| (90.2/100)
+|                            |        |   |  |  |     |  +--Tc01_g006550_OG-SHR-1
+|                            |        |   |  |  |     +**| (72.3/100)
+|                            |        |   |  |  |        +--VITVI_LOC100263197_OG-SHR-1
+|                            |        |   |  +--| (39.6/48)
+|                            |        |   |     |  +--Ma01_g15900_OG-SHR-1
+|                            |        |   |     +--| (99/99)
+|                            |        |   |        |           +--Ma04_g17020_OG-SHR-1
+|                            |        |   |        |        +--| (87.6/49)
+|                            |        |   |        |        |  +--Ma08_g31390_OG-SHR-1
+|                            |        |   |        |     +--| (87.5/48)
+|                            |        |   |        |     |  |  +--Os03g31880_OG-SHR-1
+|                            |        |   |        |     |  +--| (96.9/100)
+|                            |        |   |        |     |     +--Os07g39820_OG-SHR-1
+|                            |        |   |        |  +--| (78.5/48)
+|                            |        |   |        |  |  +**PHODA_LOC103705312_OG-SHR-1
+|                            |        |   |        +--| (79.3/89)
+|                            |        |   |           +--PHODA_LOC103716950_OG-SHR-1
+|                            |        +---| (92.8/95)
+|                            |            |  +-------AMBTR_LOC18448723_OG-SHR-2
+|                            |            +--| (16.9/72)
+|                            |               |           +--Cc03_g12280_OG-SHR-2
+|                            |               |        +--| (32/95)
+|                            |               |        |  +--Tc04_g019740_OG-SHR-2
+|                            |               |     +--| (82.4/100)
+|                            |               |     |  +--VITVI_LOC100854487_OG-SHR-2
+|                            |               |  +--| (80.7/87)
+|                            |               |  |  |     +---Ma10_g16450_OG-SHR-2
+|                            |               |  |  |  +--| (79.4/87)
+|                            |               |  |  |  |  +--Ma09_g20690_OG-SHR-2
+|                            |               |  |  +--| (84.6/85)
+|                            |               |  |     +--Ma09_g02320_OG-SHR-2
+|                            |               +--| (94.1/99)
+|                            |                  |  +--PHODA_LOC103708579_OG-SHR-2
+|                            |                  +--| (82.3/97)
+|                            |                     +--PHODA_LOC103715985_OG-SHR-2
+|                        +---| (96.5/99)
+|                        |   |      +--AMBTR_LOC18427652_OG-PAT-1
+|                        |   |   +--| (86.4/100)
+|                        |   |   |  |        +--AMBTR_LOC18440964_OG-PAT-2
+|                        |   |   |  |     +--| (100/100)
+|                        |   |   |  |     |  |     +--Cc05_g13080_OG-PAT-2
+|                        |   |   |  |     |  |  +--| (95.4/100)
+|                        |   |   |  |     |  |  |  |  +--Tc07_g005270_OG-PAT-2
+|                        |   |   |  |     |  |  |  +--| (74.4/100)
+|                        |   |   |  |     |  |  |     +--VITVI_LOC100267541_OG-PAT-2
+|                        |   |   |  |     |  +--| (84.9/100)
+|                        |   |   |  |     |     |                 +--Ma06_g25670_OG-PAT-2
+|                        |   |   |  |     |     |              +--| (60.1/71)
+|                        |   |   |  |     |     |              |  +--Ma09_g25150_OG-PAT-2
+|                        |   |   |  |     |     |           +--| (80.3/72)
+|                        |   |   |  |     |     |           |  +--Ma09_g11650_OG-PAT-2
+|                        |   |   |  |     |     |        +--| (96.7/72)
+|                        |   |   |  |     |     |        |  +--Ma08_g03530_OG-PAT-2
+|                        |   |   |  |     |     |     +--| (47.5/70)
+|                        |   |   |  |     |     |     |  +**PHODA_LOC103696316_OG-PAT-2
+|                        |   |   |  |     |     |  +--| (82.1/71)
+|                        |   |   |  |     |     |  |  +--PHODA_LOC103712632_OG-PAT-2
+|                        |   |   |  |     |     +--| (92.6/100)
+|                        |   |   |  |     |        +--Os07g36170_CIGR1__OG-PAT-2
+|                        |   |   |  |  +--| (79.5/89)
+|                        |   |   |  |  |  |              +--AT2G04890_OG-PAT-1
+|                        |   |   |  |  |  |           +--| (79.2/96)
+|                        |   |   |  |  |  |           |  |  +--AT5G48150_PAT1__OG-PAT-1
+|                        |   |   |  |  |  |           |  +**| (62.3/95)
+|                        |   |   |  |  |  |           |     +--Tc01_g018470_OG-PAT-1
+|                        |   |   |  |  |  |        +--| (86.1/100)
+|                        |   |   |  |  |  |        |  +--VITVI_LOC100261403_OG-PAT-1
+|                        |   |   |  |  |  |     +--| (96.1/100)
+|                        |   |   |  |  |  |     |  +--Cc00_g06820_OG-PAT-1
+|                        |   |   |  |  |  |  +--| (69.4/26)
+|                        |   |   |  |  |  |  |  |        +--Ma04_g07000_OG-PAT-1
+|                        |   |   |  |  |  |  |  |     +--| (81/100)
+|                        |   |   |  |  |  |  |  |     |  +--Ma04_g11040_OG-PAT-1
+|                        |   |   |  |  |  |  |  |  +**| (24.6/79)
+|                        |   |   |  |  |  |  |  |  |  +--Ma01_g22010_OG-PAT-1
+|                        |   |   |  |  |  |  |  +--| (96.8/100)
+|                        |   |   |  |  |  |  |     |     +---Os07g39470_CIGR2__OG-PAT-1
+|                        |   |   |  |  |  |  |     |  +--| (87.9/97)
+|                        |   |   |  |  |  |  |     |  |  +--PHODA_LOC103700863_OG-PAT-1
+|                        |   |   |  |  |  |  |     +**| (0/71)
+|                        |   |   |  |  |  |  |        +--PHODA_LOC103714936_OG-PAT-1
+|                        |   |   |  |  |  +--| (88.1/90)
+|                        |   |   |  |  |     |           +-----AT4G17230_OG-PAT-1
+|                        |   |   |  |  |     |        +--| (94.5/100)
+|                        |   |   |  |  |     |        |  +--Tc06_g020560_OG-PAT-1
+|                        |   |   |  |  |     |     +--| (82.5/100)
+|                        |   |   |  |  |     |     |  +--VITVI_LOC100245041_OG-PAT-1
+|                        |   |   |  |  |     |  +--| (99.8/100)
+|                        |   |   |  |  |     |  |  +--Cc09_g00640_OG-PAT-1
+|                        |   |   |  |  |     +**| (61.4/26)
+|                        |   |   |  |  |        |  +--Os03g09280_OG-PAT-1
+|                        |   |   |  |  |        +--| (99/100)
+|                        |   |   |  |  |           +--Os10g22430_OG-PAT-1
+|                        |   |   |  +--| (89.5/99)
+|                        |   |   |     |     +--AT1G50600_OG-PAT-1
+|                        |   |   |     |  +--| (3.2/86)
+|                        |   |   |     |  |  +--Tc07_g002000_OG-PAT-1
+|                        |   |   |     +--| (84.4/100)
+|                        |   |   |        +--VITVI_LOC100250258_OG-PAT-1
+|                        |   +---| (97.4/100)
+|                        |       |        +---AMBTR_LOC18432892_OG-PAT-3
+|                        |       |     +--| (75/99)
+|                        |       |     |  |        +---AT1G21450_OG-PAT-3
+|                        |       |     |  |     +--| (91.6/100)
+|                        |       |     |  |     |  +--Tc08_g012470_OG-PAT-3
+|                        |       |     |  |  +--| (90.5/100)
+|                        |       |     |  |  |  |  +---Cc10_g13150_OG-PAT-3
+|                        |       |     |  |  |  +--| (71.4/100)
+|                        |       |     |  |  |     +--VITVI_LOC100253954_OG-PAT-3
+|                        |       |     |  +--| (65.5/99)
+|                        |       |     |     +--VITVI_LOC100854518_OG-PAT-3
+|                        |       |  +--| (65.2/95)
+|                        |       |  |  |           +--Ma10_g17350_OG-PAT-3
+|                        |       |  |  |        +--| (19.1/90)
+|                        |       |  |  |        |  +--Ma06_g13300_OG-PAT-3
+|                        |       |  |  |     +--| (93.1/100)
+|                        |       |  |  |     |  +--Ma03_g02280_OG-PAT-3
+|                        |       |  |  |  +--| (68/95)
+|                        |       |  |  |  |  +----Os01g65900_OG-PAT-3
+|                        |       |  |  +--| (89.7/96)
+|                        |       |  |     +--PHODA_LOC103719135_OG-PAT-3
+|                        |       +--| (94.9/100)
+|                        |          |               +----AT5G52510_OG-PAT-4
+|                        |          |            +--| (66.7/100)
+|                        |          |            |  +---Tc03_g020070_OG-PAT-4
+|                        |          |         +--| (94.9/100)
+|                        |          |         |  |  +---Cc02_g02540_OG-PAT-4
+|                        |          |         |  +--| (86.1/100)
+|                        |          |         |     +---VITVI_LOC100261057_OG-PAT-4
+|                        |          +---------| (100/100)
+|                        |                    |      +---Ma11_g02690_OG-PAT-4
+|                        |                    |   +--| (79.7/97)
+|                        |                    |   |  |     +--Ma04_g23420_OG-PAT-4
+|                        |                    |   |  |  +--| (84.4/99)
+|                        |                    |   |  |  |  |  +--Ma04_g31520_OG-PAT-4
+|                        |                    |   |  |  |  +--| (95.3/100)
+|                        |                    |   |  |  |     +--Ma09_g19630_OG-PAT-4
+|                        |                    |   |  +--| (87.9/97)
+|                        |                    |   |     |     +--Ma04_g32970_OG-PAT-4
+|                        |                    |   |     |  +--| (84.9/100)
+|                        |                    |   |     |  |  +--Ma05_g12570_OG-PAT-4
+|                        |                    |   |     +--| (77.3/100)
+|                        |                    |   |        +--Ma05_g16130_OG-PAT-4
+|                        |                    +---| (98.6/100)
+|                        |                        |        +---Os02g45760_OG-PAT-4
+|                        |                        |  +-----| (99.9/100)
+|                        |                        |  |     +--Os04g49110_OG-PAT-4
+|                        |                        +--| (14.9/89)
+|                        |                           |  +--PHODA_LOC103702695_OG-PAT-4
+|                        |                           +--| (87.3/100)
+|                        |                              +--PHODA_LOC103719657_OG-PAT-4
+|                     +--| (7.3/51)
+|                     |  |               +-------AMBTR_LOC18447384_OG-LS
+|                     |  |            +--| (90.1/84)
+|                     |  |            |  |              +--Ma01_g00100_OG-LS
+|                     |  |            |  |           +--| (96.9/100)
+|                     |  |            |  |           |  +--Ma07_g16700_OG-LS
+|                     |  |            |  |        +--| (41.8/70)
+|                     |  |            |  |        |  |      +--Os02g10360_OG-LS
+|                     |  |            |  |        |  +------| (100/100)
+|                     |  |            |  |        |         +--Os06g40780_MOC1__OG-LS
+|                     |  |            |  |     +--| (84.3/91)
+|                     |  |            |  |     |  |  +--Ma01_g12700_OG-LS
+|                     |  |            |  |     |  +**| (0/62)
+|                     |  |            |  |     |     +--Ma03_g11670_OG-LS
+|                     |  |            |  |  +--| (89.8/92)
+|                     |  |            |  |  |  |  +--PHODA_LOC103702435_OG-LS
+|                     |  |            |  |  |  +--| (86.9/99)
+|                     |  |            |  |  |     +--PHODA_LOC103713574_OG-LS
+|                     |  |            |  +--| (88.2/99)
+|                     |  |            |     |  +--PHODA_LOC103718946_OG-LS
+|                     |  |            |     +--| (50.3/99)
+|                     |  |            |        +--PHODA_LOC103722391_OG-LS
+|                     |  |         +--| (85.5/88)
+|                     |  |         |  |  +--Cc05_g15850_OG-LS
+|                     |  |         |  +--| (10.9/87)
+|                     |  |         |     +--VITVI_LOC100261722_OG-LS
+|                     |  |      +--| (75.4/84)
+|                     |  |      |  +-----AT1G55580_LAS__OG-LS
+|                     |  +------| (100/100)
+|                     |         +--Tc00_g007680_OG-LS
+|                  +--| (83.7/60)
+|                  |  |                        +--AMBTR_LOC18433702_OG-NSP2-Amb
+|                  |  |               +--------| (99.8/100)
+|                  |  |               |        +--AMBTR_LOC18433705_OG-NSP2-Amb
+|                  |  |         +-----| (93.1/98)
+|                  |  |         |     |          +-------AMBTR_LOC18437110_OG-NSP2-3
+|                  |  |         |     +----------| (99.4/100)
+|                  |  |         |                |        +-----Cc06_g00940_OG-NSP2-3
+|                  |  |         |                |     +--| (44.8/72)
+|                  |  |         |                |     |  |        +-----Cc06_g00950_OG-NSP2-3
+|                  |  |         |                |     |  |     +--| (78.5/91)
+|                  |  |         |                |     |  |     |  |   +--VITVI_LOC100854695_OG-NSP2-3
+|                  |  |         |                |     |  |     |  +---| (99.8/100)
+|                  |  |         |                |     |  |     |      +--VITVI_LOC104877372_OG-NSP2-3
+|                  |  |         |                |     |  |  +--| (44.8/69)
+|                  |  |         |                |     |  |  |  +-------Tc09_g034350_OG-NSP2-3
+|                  |  |         |                |     |  +--| (75/75)
+|                  |  |         |                |     |     +--VITVI_LOC104880018_OG-NSP2-3
+|                  |  |         |                +-----| (97/78)
+|                  |  |         |                      +---Tc05_g001850_OG-NSP2-3
+|                  |  |      +--| (46.6/81)
+|                  |  |      |  |  +------AMBTR_LOC18444325_OG-NSP2-2
+|                  |  |      |  +--| (93/100)
+|                  |  |      |     |     +----Cc07_g17440_OG-NSP2-2
+|                  |  |      |     |  +--| (86.1/98)
+|                  |  |      |     |  |  +--VITVI_LOC100248787_OG-NSP2-2
+|                  |  |      |     +--| (67/99)
+|                  |  |      |        |      +---Os11g06180_OG-NSP2-2
+|                  |  |      |        |  +---| (93.8/100)
+|                  |  |      |        |  |   +------Os12g06540_OG-NSP2-2
+|                  |  |      |        +--| (81.6/97)
+|                  |  |      |           +--PHODA_LOC103701373_OG-NSP2-2
+|                  |  |   +--| (84.6/89)
+|                  |  |   |  |                            +-----AMBTR_LOC18445615_OG-HAM-II
+|                  |  |   |  |                         +--| (86/91)
+|                  |  |   |  |                         |  |                 +--Ma11_g04080_OG-HAM-II
+|                  |  |   |  |                         |  |              +--| (46.4/80)
+|                  |  |   |  |                         |  |              |  +--Ma08_g10950_OG-HAM-II
+|                  |  |   |  |                         |  |           +--| (71.5/78)
+|                  |  |   |  |                         |  |           |  +--Ma05_g23270_OG-HAM-II
+|                  |  |   |  |                         |  |        +--| (96.1/99)
+|                  |  |   |  |                         |  |        |  +--Ma11_g19440_OG-HAM-II
+|                  |  |   |  |                         |  |     +--| (92.8/84)
+|                  |  |   |  |                         |  |     |  |  +--PHODA_LOC103705134_OG-HAM-II
+|                  |  |   |  |                         |  |     |  +--| (99.9/100)
+|                  |  |   |  |                         |  |     |     +--PHODA_LOC103712147_OG-HAM-II
+|                  |  |   |  |                         |  |  +--| (74.3/100)
+|                  |  |   |  |                         |  |  |  |           +**Os02g44360_OG-HAM-II
+|                  |  |   |  |                         |  |  |  |        +--| (94.9/100)
+|                  |  |   |  |                         |  |  |  |        |  |  +--Os02g44370_OG-HAM-II
+|                  |  |   |  |                         |  |  |  |        |  +--| (7.6/67)
+|                  |  |   |  |                         |  |  |  |        |     +--Os04g46860_OG-HAM-II
+|                  |  |   |  |                         |  |  |  |     +--| (88.6/100)
+|                  |  |   |  |                         |  |  |  |     |  +---------Os06g01620_OG-HAM-II
+|                  |  |   |  |                         |  |  |  |  +--| (95.3/98)
+|                  |  |   |  |                         |  |  |  |  |  +-----Os10g40390_OG-HAM-II
+|                  |  |   |  |                         |  |  |  +--| (40.1/73)
+|                  |  |   |  |                         |  |  |     |  +--PHODA_LOC103710711_OG-HAM-II
+|                  |  |   |  |                         |  |  |     +--| (31.2/97)
+|                  |  |   |  |                         |  |  |        +--PHODA_LOC103712252_OG-HAM-II
+|                  |  |   |  |                         |  +--| (97/100)
+|                  |  |   |  |                         |     |     +--Ma04_g25650_OG-HAM-II
+|                  |  |   |  |                         |     |  +--| (90/100)
+|                  |  |   |  |                         |     |  |  +--Ma07_g06770_OG-HAM-II
+|                  |  |   |  |                         |     +--| (91.3/100)
+|                  |  |   |  |                         |        +--Ma06_g38750_OG-HAM-II
+|                  |  |   |  |                      +--| (88.2/89)
+|                  |  |   |  |                      |  +----Cc08_g12670_OG-HAM-II
+|                  |  |   |  |                   +--| (86.5/87)
+|                  |  |   |  |                   |  |  +--Cc02_g24390_OG-HAM-II
+|                  |  |   |  |                   |  +--| (69.4/92)
+|                  |  |   |  |                   |     |  +--Tc03_g025170_OG-HAM-II
+|                  |  |   |  |                   |     +--| (74.9/99)
+|                  |  |   |  |                   |        +--VITVI_LOC100252271_OG-HAM-II
+|                  |  |   |  |                +--| (64.8/85)
+|                  |  |   |  |                |  +--VITVI_LOC100267664_OG-HAM-II
+|                  |  |   |  |            +---| (98.4/96)
+|                  |  |   |  |            |   |           +--AT2G45160_OG-HAM-II
+|                  |  |   |  |            |   |     +-----| (100/100)
+|                  |  |   |  |            |   |     |     +---AT3G60630_OG-HAM-II
+|                  |  |   |  |            |   |  +--| (89.9/88)
+|                  |  |   |  |            |   |  |  +--AT4G00150_OG-HAM-II
+|                  |  |   |  |            |   +--| (79.7/85)
+|                  |  |   |  |            |      +--Tc01_g038130_OG-HAM-II
+|                  |  |   |  +------------| (100/100)
+|                  |  |   |               |  +-----AMBTR_LOC18445865_OG-HAM-I
+|                  |  |   |               +--| (82.8/100)
+|                  |  |   |                  |            +----AT4G36710_OG-HAM-I
+|                  |  |   |                  |         +--| (94.7/99)
+|                  |  |   |                  |         |  +--Tc01_g003560_OG-HAM-I
+|                  |  |   |                  |      +--| (72.6/98)
+|                  |  |   |                  |      |  +--VITVI_LOC100251313_OG-HAM-I
+|                  |  |   |                  |  +---| (96.5/100)
+|                  |  |   |                  |  |   +---Cc07_g09180_OG-HAM-I
+|                  |  |   |                  +--| (94.6/100)
+|                  |  |   |                     |        +--Ma03_g31190_OG-HAM-I
+|                  |  |   |                     |     +--| (98.2/100)
+|                  |  |   |                     |     |  |  +--Ma04_g03560_OG-HAM-I
+|                  |  |   |                     |     |  +--| (77.7/100)
+|                  |  |   |                     |     |     +--Ma04_g07170_OG-HAM-I
+|                  |  |   |                     +-----| (99.4/100)
+|                  |  |   |                           |  +--PHODA_LOC103697926_OG-HAM-I
+|                  |  |   |                           +--| (88.4/100)
+|                  |  |   |                              +--PHODA_LOC103711304_OG-HAM-I
+|                  |  +---| (99.8/98)
+|                  |      |  +--AMBTR_LOC18995752_OG-NSP2-1
+|                  |      +--| (97.7/100)
+|                  |         |        +-----AT4G08250_OG-NSP2-1
+|                  |         |     +--| (59.7/93)
+|                  |         |     |  +**Tc08_g010330_OG-NSP2-1
+|                  |         |  +--| (76.7/90)
+|                  |         |  |  |        +--Ma08_g16560_OG-NSP2-1
+|                  |         |  |  |     +--| (71.7/100)
+|                  |         |  |  |     |  +--Os03g15680_OG-NSP2-1
+|                  |         |  |  |  +--| (99.6/100)
+|                  |         |  |  |  |  |  +--PHODA_LOC103701821_OG-NSP2-1
+|                  |         |  |  |  |  +--| (44.6/100)
+|                  |         |  |  |  |     +--PHODA_LOC103720306_OG-NSP2-1
+|                  |         |  |  +--| (85.5/100)
+|                  |         |  |     +--VITVI_LOC100250491_OG-NSP2-1
+|                  |         +--| (93.2/100)
+|                  |            +--CC10_complement_16164152..16165708__OG-NSP2-1
+|               +--| (79.6/42)
+|               |  |                            +--AMBTR_LOC18422344_OG-DELLA-1
+|               |  |                         +--| (89.4/97)
+|               |  |                         |  |           +--AT1G14920_GAI__OG-DELLA-1
+|               |  |                         |  |        +--| (91.4/100)
+|               |  |                         |  |        |  +--AT2G01570_RGA__OG-DELLA-1
+|               |  |                         |  |     +**| (71.7/99)
+|               |  |                         |  |     |  +--VITVI_LOC100232937_OG-DELLA-1
+|               |  |                         |  |  +**| (0/94)
+|               |  |                         |  |  |  +--Tc02_g028520_OG-DELLA-1
+|               |  |                         |  +--| (6.4/82)
+|               |  |                         |     +--Cc11_g08290_OG-DELLA-1
+|               |  |                      +**| (72.3/68)
+|               |  |                      |  |        +--AT1G66350_RGL1__OG-DELLA-1
+|               |  |                      |  |     +--| (91.4/100)
+|               |  |                      |  |     |  |  +--AT3G03450_RGL2__OG-DELLA-1
+|               |  |                      |  |     |  +--| (90.6/98)
+|               |  |                      |  |     |     +--AT5G17490_RGL3__OG-DELLA-1
+|               |  |                      |  |  +**| (0/92)
+|               |  |                      |  |  |  +--Tc00_g085970_OG-DELLA-1
+|               |  |                      |  +**| (80.1/99)
+|               |  |                      |     +--VITVI_LOC100253268_OG-DELLA-1
+|               |  |                   +--| (91.9/98)
+|               |  |                   |  +--Cc07_g13590_OG-DELLA-1
+|               |  |                +**| (38.9/57)
+|               |  |                |  +--Ma01_g14650_OG-DELLA-1
+|               |  |             +--| (85.8/68)
+|               |  |             |  |              +--Ma10_g19630_OG-DELLA-1
+|               |  |             |  |           +--| (74.3/100)
+|               |  |             |  |           |  +--Ma02_g24350_OG-DELLA-1
+|               |  |             |  |        +--| (84.3/100)
+|               |  |             |  |        |  +**Ma08_g17700_OG-DELLA-1
+|               |  |             |  |     +--| (84.3/99)
+|               |  |             |  |     |  +--Os03g49990_GAI/SLR1__OG-DELLA-1
+|               |  |             |  |  +--| (85.2/95)
+|               |  |             |  |  |  +**PHODA_LOC103721390_OG-DELLA-1
+|               |  |             |  +**| (74.3/48)
+|               |  |             |     +--PHODA_LOC103701852_OG-DELLA-1
+|               |  |        +----| (99.8/100)
+|               |  |        |    |     +--AMBTR_LOC18425039_OG-DELLA-2
+|               |  |        |    |  +--| (83.5/86)
+|               |  |        |    |  |  |  +--Os01g45860_OG-DELLA-2
+|               |  |        |    |  |  +--| (98.9/100)
+|               |  |        |    |  |     +-----Os05g49930_OG-DELLA-2
+|               |  |        |    +--| (97.7/93)
+|               |  |        |       |        +--Cc06_g09110_OG-DELLA-2
+|               |  |        |       |     +--| (89.8/100)
+|               |  |        |       |     |  |  +--Tc09_g010580_OG-DELLA-2
+|               |  |        |       |     |  +--| (13/99)
+|               |  |        |       |     |     +--VITVI_LOC100249084_OG-DELLA-2
+|               |  |        |       |  +--| (80.8/98)
+|               |  |        |       |  |  +--Ma06_g36470_OG-DELLA-2
+|               |  |        |       +**| (0/56)
+|               |  |        |          |  +--PHODA_LOC103697278_OG-DELLA-2
+|               |  |        |          +--| (87.4/98)
+|               |  |        |             +--PHODA_LOC103721072_OG-DELLA-2
+|               |  |     +**| (16.4/13)
+|               |  |     |  |         +--AMBTR_LOC18447736_OG-DLT
+|               |  |     |  +---------| (100/100)
+|               |  |     |            |           +----AT1G63100_OG-DLT
+|               |  |     |            |        +--| (50.3/66)
+|               |  |     |            |        |  +--Tc03_g026770_OG-DLT
+|               |  |     |            |     +--| (42.2/63)
+|               |  |     |            |     |  +--VITVI_LOC100247949_OG-DLT
+|               |  |     |            |  +--| (96/100)
+|               |  |     |            |  |  +--Cc08_g14050_OG-DLT
+|               |  |     |            +--| (62.7/99)
+|               |  |     |               |        +--Ma01_g12080_OG-DLT
+|               |  |     |               |     +--| (92.4/97)
+|               |  |     |               |     |  |  +--Ma04_g26390_OG-DLT
+|               |  |     |               |     |  +--| (71.4/94)
+|               |  |     |               |     |     +--Ma07_g05950_OG-DLT
+|               |  |     |               |  +--| (74.8/67)
+|               |  |     |               |  |  +-----Os06g03710_OG-DLT
+|               |  |     |               +--| (94.6/96)
+|               |  |     |                  |  +--PHODA_LOC103698941_OG-DLT
+|               |  |     |                  +--| (83.1/100)
+|               |  |     |                     +--PHODA_LOC103715078_OG-DLT
+|               |  |  +--| (76.3/43)
+|               |  |  |  |         +---AMBTR_LOC18436680_OG-SCLA
+|               |  |  |  |  +------| (99.8/100)
+|               |  |  |  |  |      |        +**Cc00_g08580_OG-SCLA
+|               |  |  |  |  |      |     +--| (97.8/100)
+|               |  |  |  |  |      |     |  +**Cc08_g06100_OG-SCLA
+|               |  |  |  |  |      |  +--| (83.9/100)
+|               |  |  |  |  |      |  |  |  +--Tc08_g016010_OG-SCLA
+|               |  |  |  |  |      |  |  +--| (92.1/100)
+|               |  |  |  |  |      |  |     +--VITVI_LOC100242818_OG-SCLA
+|               |  |  |  |  |      +--| (6.9/60)
+|               |  |  |  |  |         |        +---Ma10_g10710_OG-SCLA
+|               |  |  |  |  |         |     +--| (99.5/100)
+|               |  |  |  |  |         |     |  +--Ma06_g19260_OG-SCLA
+|               |  |  |  |  |         |  +--| (61.6/72)
+|               |  |  |  |  |         |  |  |  +--------Os04g35250_OG-SCLA
+|               |  |  |  |  |         |  |  +**| (0/64)
+|               |  |  |  |  |         |  |     +--PHODA_LOC103701394_OG-SCLA
+|               |  |  |  |  |         +--| (96/89)
+|               |  |  |  |  |            +--PHODA_LOC103703260_OG-SCLA
+|               |  |  |  +--| (87.6/93)
+|               |  |  |     |       +--AMBTR_LOC18445829_OG-SCL4/7
+|               |  |  |     +-------| (100/100)
+|               |  |  |             |           +--AT3G50650_OG-SCL4/7
+|               |  |  |             |        +--| (96.3/100)
+|               |  |  |             |        |  +--AT5G66770_OG-SCL4/7
+|               |  |  |             |     +--| (90.5/99)
+|               |  |  |             |     |  |  +--Cc07_g09460_OG-SCL4/7
+|               |  |  |             |     |  +--| (89.7/99)
+|               |  |  |             |     |     |  +--Tc01_g003290_OG-SCL4/7
+|               |  |  |             |     |     +**| (0/81)
+|               |  |  |             |     |        +--VITVI_LOC100246179_OG-SCL4/7
+|               |  |  |             |  +--| (57/99)
+|               |  |  |             |  |  |     +--Ma03_g31740_OG-SCL4/7
+|               |  |  |             |  |  |  +--| (94.1/99)
+|               |  |  |             |  |  |  |  |  +--Ma04_g07320_OG-SCL4/7
+|               |  |  |             |  |  |  |  +--| (71.8/99)
+|               |  |  |             |  |  |  |     +--Ma07_g28380_OG-SCL4/7
+|               |  |  |             |  |  +--| (60.9/100)
+|               |  |  |             |  |     |  +--PHODA_LOC103704239_OG-SCL4/7
+|               |  |  |             |  |     +--| (88.3/100)
+|               |  |  |             |  |        +--PHODA_LOC103707594_OG-SCL4/7
+|               |  |  |             +--| (70.3/99)
+|               |  |  |                +---Os03g51330_OG-SCL4/7
+|               |  +**| (0/19)
+|               |     |                                                         +---AMBTR_LOC18436160_OG-LISCL
+|               |     |                                                      +--| (85/82)
+|               |     |                                                      |  |       +---AT1G07520_OG-LISCL
+|               |     |                                                      |  |  +----| (100/100)
+|               |     |                                                      |  |  |    +--AT2G29065_OG-LISCL
+|               |     |                                                      |  +--| (75.9/97)
+|               |     |                                                      |     |  +--PHODA_LOC103697097_OG-LISCL
+|               |     |                                                      |     +--| (81.3/95)
+|               |     |                                                      |        +--PHODA_LOC103704163_OG-LISCL
+|               |     |                                                   +--| (83.6/73)
+|               |     |                                                   |  |     +--Os01g62460_OG-LISCL
+|               |     |                                                   |  |  +--| (5.1/63)
+|               |     |                                                   |  |  |  +---Os04g50060_OG-LISCL
+|               |     |                                                   |  +--| (87.4/84)
+|               |     |                                                   |     |                 +--Os11g04400_OG-LISCL
+|               |     |                                                   |     |           +-----| (99.7/100)
+|               |     |                                                   |     |           |     +**Os12g04200_OG-LISCL
+|               |     |                                                   |     |        +--| (95.3/100)
+|               |     |                                                   |     |        |  |      +--Os11g47910_OG-LISCL
+|               |     |                                                   |     |        |  +------| (100/100)
+|               |     |                                                   |     |        |         +--Os11g47920_OG-LISCL
+|               |     |                                                   |     |     +--| (55/99)
+|               |     |                                                   |     |     |  |  +--Os11g47870_OG-LISCL
+|               |     |                                                   |     |     |  +--| (94.8/100)
+|               |     |                                                   |     |     |     +--Os11g47890_OG-LISCL
+|               |     |                                                   |     |  +--| (78/99)
+|               |     |                                                   |     |  |  +----Os11g47900_OG-LISCL
+|               |     |                                                   |     +--| (99.1/100)
+|               |     |                                                   |        +--Os12g38490_OG-LISCL
+|               |     |                                                +--| (77.7/72)
+|               |     |                                                |  |  +--Ma05_g08020_OG-LISCL
+|               |     |                                                |  +--| (84.6/98)
+|               |     |                                                |     |  +--Ma06_g36050_OG-LISCL
+|               |     |                                                |     +--| (93.9/100)
+|               |     |                                                |        |  +--Ma08_g02350_OG-LISCL
+|               |     |                                                |        +--| (88.9/100)
+|               |     |                                                |           +--Ma00_g04570_OG-LISCL
+|               |     |                                             +--| (71.2/96)
+|               |     |                                             |  |         +----unannoted_Os05g01970_rc__OG-LISCL
+|               |     |                                             |  |     +---| (99.1/99)
+|               |     |                                             |  |     |   +--unannoted2_Os05g01970_rc__OG-LISCL
+|               |     |                                             |  |  +**| (69.7/92)
+|               |     |                                             |  |  |  +--PHODA_LOC103714321_OG-LISCL
+|               |     |                                             |  +--| (86.9/91)
+|               |     |                                             |     +--PHODA_LOC103703511_OG-LISCL
+|               |     |                                          +--| (50.7/84)
+|               |     |                                          |  |     +--Ma10_g02270_OG-LISCL
+|               |     |                                          |  |  +**| (36.8/79)
+|               |     |                                          |  |  |  +--Ma07_g15010_OG-LISCL
+|               |     |                                          |  +--| (88.2/99)
+|               |     |                                          |     +--Ma10_g22580_OG-LISCL
+|               |     |                                       +--| (93.9/98)
+|               |     |                                       |  +--Os03g48450_OG-LISCL
+|               |     |                                    +--| (85.1/98)
+|               |     |                                    |  |     +---AT2G37650_OG-LISCL
+|               |     |                                    |  |  +--| (79.3/100)
+|               |     |                                    |  |  |  +--Tc05_g004430_OG-LISCL
+|               |     |                                    |  +--| (86.1/100)
+|               |     |                                    |     |  +--Cc06_g22670_OG-LISCL
+|               |     |                                    |     +--| (50.4/99)
+|               |     |                                    |        +--VITVI_LOC100252795_OG-LISCL
+|               |     |                                 +--| (94/96)
+|               |     |                                 |  |  +--Cc02_g07650_OG-LISCL
+|               |     |                                 |  +--| (89.8/88)
+|               |     |                                 |     |  +--Tc10_g002720_OG-LISCL
+|               |     |                                 |     +--| (54.5/85)
+|               |     |                                 |        |     +--VITVI_LOC100241120_OG-LISCL
+|               |     |                                 |        |  +--| (82.8/98)
+|               |     |                                 |        |  |  |     +---VITVI_LOC100252951_OG-LISCL
+|               |     |                                 |        |  |  |  +--| (95.8/100)
+|               |     |                                 |        |  |  |  |  +--VITVI_LOC100263396_OG-LISCL
+|               |     |                                 |        |  |  +--| (77.5/98)
+|               |     |                                 |        |  |     +--VITVI_LOC100264982_OG-LISCL
+|               |     |                                 |        +--| (94.5/100)
+|               |     |                                 |           +--VITVI_LOC100242700_OG-LISCL
+|               |     |                              +--| (50.7/35)
+|               |     |                              |  |  +-----Tc09_g031480_OG-LISCL
+|               |     |                              |  +--| (39.7/70)
+|               |     |                              |     +------Tc09_g031490_OG-LISCL
+|               |     |                           +--| (84.7/76)
+|               |     |                           |  |                +---Cc01_g04280-1_OG-LISCL
+|               |     |                           |  |             +--| (96.2/100)
+|               |     |                           |  |             |  +--Cc01_g04280-2_OG-LISCL
+|               |     |                           |  |        +----| (99.9/100)
+|               |     |                           |  |        |    +--Cc01_g04290_OG-LISCL
+|               |     |                           |  |     +--| (80.3/62)
+|               |     |                           |  |     |  +--Cc01_g13060_OG-LISCL
+|               |     |                           |  |  +--| (56.8/62)
+|               |     |                           |  |  |  +--Tc09_g031500_OG-LISCL
+|               |     |                           |  +--| (93/96)
+|               |     |                           |     |  +--VITVI_LOC100251782_OG-LISCL
+|               |     |                           |     +--| (93.4/97)
+|               |     |                           |        +--VITVI_LOC100262198_OG-LISCL
+|               |     |                        +--| (77.1/15)
+|               |     |                        |  |        +--Cc01_g04300_OG-LISCL
+|               |     |                        |  |     +--| (85/100)
+|               |     |                        |  |     |  +--Cc01_g06650_OG-LISCL
+|               |     |                        |  |  +--| (94/100)
+|               |     |                        |  |  |  |  +--Cc01_g04310_OG-LISCL
+|               |     |                        |  |  |  +--| (97.5/100)
+|               |     |                        |  |  |     +--Cc01_g06640_OG-LISCL
+|               |     |                        |  +--| (88.9/99)
+|               |     |                        |     +--Cc01_g13070_OG-LISCL
+|               |     |                     +**| (0/12)
+|               |     |                     |  |     +--AT1G07530_OG-LISCL
+|               |     |                     |  |  +--| (99.9/100)
+|               |     |                     |  |  |  +--AT2G29060_OG-LISCL
+|               |     |                     |  +--| (95.2/97)
+|               |     |                     |     +--Tc09_g031510_OG-LISCL
+|               |     |                  +--| (83.6/31)
+|               |     |                  |  |  +----VITVI_LOC100245086_OG-LISCL
+|               |     |                  |  +--| (98.9/99)
+|               |     |                  |     |  +--VITVI_LOC100257123_OG-LISCL
+|               |     |                  |     +--| (65/98)
+|               |     |                  |        +--VITVI_LOC100267399_OG-LISCL
+|               |     |              +---| (97.9/95)
+|               |     |              |   +--Tc09_g031470_OG-LISCL
+|               |     |  +-----------| (100/100)
+|               |     |  |           |   +--AT3G46600_OG-LISCL
+|               |     |  |           +---| (97.2/100)
+|               |     |  |               +--AT5G59450_OG-LISCL
+|               |     +--| (90.9/75)
+|               |        |                          +--AMBTR_LOC18438696_OG-SCLB
+|               |        |                       +--| (71/99)
+|               |        |                       |  +--AMBTR_LOC18438702_OG-SCLB
+|               |        |                    +--| (82.3/99)
+|               |        |                    |  +--AMBTR_LOC18438701_OG-SCLB
+|               |        |              +-----| (100/100)
+|               |        |              |     +--AMBTR_LOC18438698_OG-SCLB
+|               |        |           +--| (79.3/97)
+|               |        |           |  |            +--PHODA_LOC103720661_OG-SCLB
+|               |        |           |  |         +--| (91.5/100)
+|               |        |           |  |         |  +**PHODA_LOC103724039_OG-SCLB
+|               |        |           |  |      +--| (86.5/98)
+|               |        |           |  |      |  |  +--PHODA_LOC103724040_OG-SCLB
+|               |        |           |  |      |  +--| (28.4/96)
+|               |        |           |  |      |     +--PHODA_LOC103724041_OG-SCLB
+|               |        |           |  +------| (100/100)
+|               |        |           |         +**PHODA_LOC103724038_OG-SCLB
+|               |        |        +--| (52.4/69)
+|               |        |        |  +----Cc01_g07010_OG-SCLB
+|               |        |     +--| (95.6/98)
+|               |        |     |  |            +--Cc03_g00940_OG-SCLB
+|               |        |     |  |         +--| (99.1/100)
+|               |        |     |  |         |  +--Cc08_g04760_OG-SCLB
+|               |        |     |  |     +---| (99.8/100)
+|               |        |     |  |     |   +--Cc03_g00950_OG-SCLB
+|               |        |     |  |  +--| (85.1/91)
+|               |        |     |  |  |  +--Tc04_g029390_OG-SCLB
+|               |        |     |  +--| (64.3/71)
+|               |        |     |     |     +---Tc01_g031760_OG-SCLB
+|               |        |     |     |  +--| (84.4/97)
+|               |        |     |     |  |  +--VITVI_LOC100250283_OG-SCLB
+|               |        |     |     +**| (0/53)
+|               |        |     |        +-------Tc04_g029380_OG-SCLB
+|               |        +-----| (98.4/100)
+|               |              +---------Cc03__712804..714285__OG-SCLB
+|            +**| (0/23)
+|            |  |            +---AMBTR_LOC18433248_OG-SCL3
+|            |  |  +---------| (100/100)
+|            |  |  |         |              +--AT1G50420_OG-SCL3
+|            |  |  |         |           +--| (82.5/76)
+|            |  |  |         |           |  +--VITVI_LOC100253019_OG-SCL3
+|            |  |  |         |        +--| (73.3/73)
+|            |  |  |         |        |  +--Cc01_g05900_OG-SCL3
+|            |  |  |         |     +--| (89.4/99)
+|            |  |  |         |     |  +--Tc09_g023730_OG-SCL3
+|            |  |  |         |  +--| (91.9/100)
+|            |  |  |         |  |  |     +-----Cc02_g29570_OG-SCL3
+|            |  |  |         |  |  |  +**| (65.2/100)
+|            |  |  |         |  |  |  |  +--VITVI_LOC100258442_OG-SCL3
+|            |  |  |         |  |  +--| (95.8/100)
+|            |  |  |         |  |     +--Tc10_g000490_OG-SCL3
+|            |  |  |         +--| (86.1/42)
+|            |  |  |            |           +--Ma11_g05610_OG-SCL3
+|            |  |  |            |        +--| (72.3/100)
+|            |  |  |            |        |  +--Ma08_g09470_OG-SCL3
+|            |  |  |            |     +--| (84.5/100)
+|            |  |  |            |     |  +--Ma11_g18690_OG-SCL3
+|            |  |  |            |  +--| (89.4/99)
+|            |  |  |            |  |  +------PHODA_LOC103705597_OG-SCL3
+|            |  |  |            +--| (91/31)
+|            |  |  |               |           +--Os01g71970_OG-SCL3
+|            |  |  |               |        +--| (96.4/100)
+|            |  |  |               |        |  |     +------Os05g31380_OG-SCL3
+|            |  |  |               |        |  +-----| (92.9/100)
+|            |  |  |               |        |        +----------Os05g31420_OG-SCL3
+|            |  |  |               |     +--| (24/96)
+|            |  |  |               |     |  |       +**Os11g04570_C-terminal__OG-SCL3
+|            |  |  |               |     |  |   +---| (97.7/100)
+|            |  |  |               |     |  |   |   +**Os12g04370_C-terminal__OG-SCL3
+|            |  |  |               |     |  +---| (94.7/100)
+|            |  |  |               |     |      |             +--Os11g04570_N-terminal__OG-SCL3
+|            |  |  |               |     |      |    +--------| (99.7/100)
+|            |  |  |               |     |      |    |        +--Os12g04370_N-terminal__OG-SCL3
+|            |  |  |               |     |      +----| (95.5/100)
+|            |  |  |               |     |           |         +--Os11g04590_OG-SCL3
+|            |  |  |               |     |           +---------| (99.7/100)
+|            |  |  |               |     |                     +**Os12g04380_OG-SCL3
+|            |  |  |               |  +--| (54.7/37)
+|            |  |  |               |  |  |             +---Tc00_g011740_OG-SCL3
+|            |  |  |               |  |  +-------------| (100/100)
+|            |  |  |               |  |                +----VITVI_LOC100263490_OG-SCL3
+|            |  |  |               +--| (80.8/30)
+|            |  |  |                  |  +--PHODA_LOC103696714_OG-SCL3
+|            |  |  |                  +--| (82.1/99)
+|            |  |  |                     +--PHODA_LOC103705075_OG-SCL3
+|            |  +--| (90.1/84)
+|            |     |  +--AMBTR_LOC18434456_OG-RAM1
+|            |     +--| (91.7/99)
+|            |        |              +--Cc07_g01010_OG-RAM1
+|            |        |           +--| (76.9/98)
+|            |        |           |  +--VITVI_LOC100263422_OG-RAM1
+|            |        |        +--| (96.3/100)
+|            |        |        |  +--Tc04_g004010_OG-RAM1
+|            |        |     +--| (78.3/98)
+|            |        |     |  +--Ma06_g22250_OG-RAM1
+|            |        |  +**| (0/1)
+|            |        |  |  +--Os11g31100_OG-RAM1
+|            |        +--| (96.5/99)
+|            |           +--PHODA_LOC103708129_OG-RAM1
+|         +--| (98.2/100)
+|         |  |              +--AMBTR_LOC18425528_OG-SCR-3
+|         |  |           +--| (98.6/100)
+|         |  |           |  +--------Os05g40710_OG-SCR-3
+|         |  |        +--| (88.6/100)
+|         |  |        |  |     +--Cc01_g18150_OG-SCR-3
+|         |  |        |  |  +--| (33.3/97)
+|         |  |        |  |  |  +--VITVI_LOC100263529_OG-SCR-3
+|         |  |        |  +--| (85.3/98)
+|         |  |        |     +--Tc01_g025440_OG-SCR-3
+|         |  |    +---| (98.6/100)
+|         |  |    |   +--PHODA_LOC103721747_OG-SCR-3
+|         |  +----| (99.7/100)
+|         |       |                 +--AMBTR_LOC18432479_OG-SCR-1
+|         |       |              +**| (0/58)
+|         |       |              |  |  +--Cc05_g00010_OG-SCR-1
+|         |       |              |  +--| (78.4/99)
+|         |       |              |     +**VITVI_LOC100265598_OG-SCR-1
+|         |       |           +**| (39.2/79)
+|         |       |           |  +--Tc00_g017070_OG-SCR-1
+|         |       |        +--| (93.9/94)
+|         |       |        |  +--AT3G54220_SCR__OG-SCR-1
+|         |       |     +**| (0/58)
+|         |       |     |  |           +**Ma11_g18500_OG-SCR-1
+|         |       |     |  |        +**| (76.8/100)
+|         |       |     |  |        |  +**Ma05_g23910_OG-SCR-1
+|         |       |     |  |     +**| (78.7/100)
+|         |       |     |  |     |  +--Ma08_g09130_OG-SCR-1
+|         |       |     |  |  +**| (0/81)
+|         |       |     |  |  |  |  +**Os11g03110_OG-SCR-1
+|         |       |     |  |  |  +--| (99.3/100)
+|         |       |     |  |  |     +**Os12g02870_OG-SCR-1
+|         |       |     |  +--| (93.7/85)
+|         |       |     |     +--PHODA_LOC103705904_OG-SCR-1
+|         |       |  +--| (87.6/85)
+|         |       |  |  +**PHODA_LOC103717883_OG-SCR-1
+|         |       +--| (93.5/98)
+|         |          |              +**AMBTR_LOC18443187_OG-SCR-2
+|         |          |           +--| (99.8/100)
+|         |          |           |  +--AMBTR_LOC18443708_OG-SCR-2
+|         |          |        +--| (73.8/81)
+|         |          |        |  |        +--AT5G41920_OG-SCR-2
+|         |          |        |  |     +--| (56.8/52)
+|         |          |        |  |     |  +--Tc01_g017050_OG-SCR-2
+|         |          |        |  |  +--| (70.8/52)
+|         |          |        |  |  |  +--VITVI_LOC100854772_OG-SCR-2
+|         |          |        |  +--| (88.8/52)
+|         |          |        |     +--Cc05_g00060_OG-SCR-2
+|         |          |     +--| (89.6/77)
+|         |          |     |  |  +--Ma04_g30070_OG-SCR-2
+|         |          |     |  +--| (39.6/45)
+|         |          |     |     +--Os07g38030_OG-SCR-2
+|         |          |  +**| (0/64)
+|         |          |  |  +--PHODA_LOC103714426_OG-SCR-2
+|         |          +--| (99.3/100)
+|         |             +--PHODA_LOC103704547_OG-SCR-2
+|     +---| (99.5/100)
+|     |   |  +----AMBTR_LOC18441847_OG-RAD1-1
+|     |   +--| (98.9/100)
+|     |      |           +--Cc04_complement_9518739..9520325__OG-RAD1-1
+|     |      |        +--| (48.3/94)
+|     |      |        |  +--Tc03_g014290_OG-RAD1-1
+|     |      |     +--| (87.2/34)
+|     |      |     |  +--VITVI_LOC100263271_OG-RAD1-1
+|     |      |  +--| (66.5/34)
+|     |      |  |  |  +--Ma08_g01100_OG-RAD1-1
+|     |      |  |  +--| (89.5/100)
+|     |      |  |     |  +----Os01g67650_OG-RAD1-1
+|     |      |  |     +--| (63/100)
+|     |      |  |        +--PHODA_LOC103714497_OG-RAD1-1
+|     |      +--| (96.2/100)
+|     |         |  +---Cc11_g16400_OG-RAD1-1
+|     |         +--| (79.9/34)
+|     |            |  +--Tc02_g026050_OG-RAD1-1
+|     |            +--| (47.8/33)
+|     |               +--VITVI_LOC100256348_OG-RAD1-1
+|  +--| (85.6/99)
+|  |  +--VITVI_LOC100262121_OG-RAD1-2
++--| (49.6/94)
+|  +--Tc00_g064930_OG-RAD1-2
+|
++--PHODA_LOC103711460_OG-RAD1-2
+
+Tree in newick format:
+
+(AMBTR_LOC18421496_OG-RAD1-2:0.1507792706,(((((((((((((AMBTR_LOC18421842_OG-SCL32-1:0.3337841346,((AT3G49950_OG-SCL32-1:0.1669460075,((Cc07_g06890_OG-SCL32-1:0.0628513062,VITVI_LOC100252691_OG-SCL32-1:0.0519507617)65.4/100:0.0158041859,Tc01_g006290_OG-SCL32-1:0.0219430194)87.1/99:0.0269571795)64.6/95:0.0208587823,(((Ma10_g11650_OG-SCL32-1:0.0335541381,Ma06_g18350_OG-SCL32-1:0.0254019845)4.5/92:0.0145593112,Ma06_g09430_OG-SCL32-1:0.0760163319)84.3/100:0.0464334150,((Os07g40020_OG-SCL32-1:0.0972939917,PHODA_LOC103695866_OG-SCL32-1:0.0601313745)21.2/58:0.0272115525,PHODA_LOC103705332_OG-SCL32-1:0.0665905504)87.9/92:0.0363000159)94.1/99:0.0620769577)93.6/94:0.0916176029)91/99:0.0948663147,(AMBTR_LOC18440973_OG-SCL32-2:0.1297645073,(((Cc05_g05360_OG-SCL32-2:0.0000010000,Cc07_g10300_OG-SCL32-2:0.0000010000)98.1/100:0.0575740438,(Tc02_g014350_OG-SCL32-2:0.0191228485,VITVI_LOC100248290_OG-SCL32-2:0.0873147819)70.8/100:0.0162010780)91.9/100:0.0490084010,(Ma06_g25650_OG-SCL32-2:0.0878668533,(Os05g42130_OG-SCL32-2:0.3194754120,PHODA_LOC103723876_OG-SCL32-2:0.0337431231)75.3/100:0.0110668288)97.5/100:0.0615551330)89.3/100:0.0531504270)83.3/99:0.0689711450)98.9/99:0.3329275576,(AMBTR_LOC18439455_OG-NSP1:0.2706095995,(((AT3G13840_OG-NSP1:0.2482432801,(Tc00_g013310_OG-NSP1:0.0675467385,VITVI_LOC100261706_OG-NSP1:0.0633571895)90.5/96:0.0505913020)10.4/94:0.0129723060,Cc04_g01330_OG-NSP1:0.0978147143)95.2/96:0.1262935693,(Ma10_g17600_OG-NSP1:0.1329287070,(Os03g29480_OG-NSP1:0.2499015668,(PHODA_LOC103712559_OG-NSP1:0.0248982478,PHODA_LOC103716290_OG-NSP1:0.0701900449)81.2/100:0.0213582701)48.4/99:0.0273434834)92.9/100:0.0928987850)97.2/100:0.2688461387)100/100:0.6511864864)74.8/94:0.1322805539,((AMBTR_LOC18430893_OG-SHR-1:0.3065187515,((AT4G37650_SHR__OG-SHR-1:0.1373048458,(Cc07_g07090_OG-SHR-1:0.0154822527,(Tc01_g006550_OG-SHR-1:0.0450890950,VITVI_LOC100263197_OG-SHR-1:0.0147289000)72.3/100:0.0064949207)90.2/100:0.0396601273)85.4/100:0.0367910438,(Ma01_g15900_OG-SHR-1:0.0693379664,((((Ma04_g17020_OG-SHR-1:0.0701966967,Ma08_g31390_OG-SHR-1:0.0381168235)87.6/49:0.0251953402,(Os03g31880_OG-SHR-1:0.0460290701,Os07g39820_OG-SHR-1:0.0150431896)96.9/100:0.0498998022)87.5/48:0.0263975046,PHODA_LOC103705312_OG-SHR-1:0.0050807275)78.5/48:0.0106695616,PHODA_LOC103716950_OG-SHR-1:0.0147682345)79.3/89:0.0189779610)99/99:0.1345473937)39.6/48:0.0398546312)79.8/95:0.0464694468,(AMBTR_LOC18448723_OG-SHR-2:0.3359516823,((((Cc03_g12280_OG-SHR-2:0.0498679317,Tc04_g019740_OG-SHR-2:0.0267944303)32/95:0.0092453951,VITVI_LOC100854487_OG-SHR-2:0.0184147465)82.4/100:0.0253212948,((Ma10_g16450_OG-SHR-2:0.1971958923,Ma09_g20690_OG-SHR-2:0.0802624249)79.4/87:0.0212767307,Ma09_g02320_OG-SHR-2:0.0491622653)84.6/85:0.0257613538)80.7/87:0.0246510415,(PHODA_LOC103708579_OG-SHR-2:0.0263365362,PHODA_LOC103715985_OG-SHR-2:0.0792920524)82.3/97:0.0250984405)94.1/99:0.0780411452)16.9/72:0.0397381435)92.8/95:0.1751016087)100/100:0.3703555697,((AMBTR_LOC18427652_OG-PAT-1:0.0565557599,(((AMBTR_LOC18440964_OG-PAT-2:0.0659734197,((Cc05_g13080_OG-PAT-2:0.0898297565,(Tc07_g005270_OG-PAT-2:0.0778458328,VITVI_LOC100267541_OG-PAT-2:0.0521201503)74.4/100:0.0123903770)95.4/100:0.0616466707,((((((Ma06_g25670_OG-PAT-2:0.0755867577,Ma09_g25150_OG-PAT-2:0.0566321150)60.1/71:0.0223715306,Ma09_g11650_OG-PAT-2:0.0511305775)80.3/72:0.0162434103,Ma08_g03530_OG-PAT-2:0.0254862181)96.7/72:0.0395318026,PHODA_LOC103696316_OG-PAT-2:0.0063156534)47.5/70:0.0109969428,PHODA_LOC103712632_OG-PAT-2:0.0124355432)82.1/71:0.0360757461,Os07g36170_CIGR1__OG-PAT-2:0.0898593031)92.6/100:0.0539440710)84.9/100:0.0357048158)100/100:0.1506085389,(((((AT2G04890_OG-PAT-1:0.1362653777,(AT5G48150_PAT1__OG-PAT-1:0.1318344684,Tc01_g018470_OG-PAT-1:0.0246823516)62.3/95:0.0043638794)79.2/96:0.0146553011,VITVI_LOC100261403_OG-PAT-1:0.0227619274)86.1/100:0.0287742685,Cc00_g06820_OG-PAT-1:0.0375804003)96.1/100:0.0416637159,(((Ma04_g07000_OG-PAT-1:0.0612411421,Ma04_g11040_OG-PAT-1:0.0309162060)81/100:0.0132857736,Ma01_g22010_OG-PAT-1:0.0387640613)24.6/79:0.0072571203,((Os07g39470_CIGR2__OG-PAT-1:0.1779504928,PHODA_LOC103700863_OG-PAT-1:0.0884651030)87.9/97:0.0398572212,PHODA_LOC103714936_OG-PAT-1:0.0380364163)0/71:0.0000025260)96.8/100:0.0458247420)69.4/26:0.0123154599,((((AT4G17230_OG-PAT-1:0.2808079279,Tc06_g020560_OG-PAT-1:0.1271915475)94.5/100:0.0846016040,VITVI_LOC100245041_OG-PAT-1:0.0637314649)82.5/100:0.0297020326,Cc09_g00640_OG-PAT-1:0.1409960346)99.8/100:0.1438205170,(Os03g09280_OG-PAT-1:0.1154136639,Os10g22430_OG-PAT-1:0.0156802287)99/100:0.0912173383)61.4/26:0.0067909983)88.1/90:0.0340286072)79.5/89:0.0303055743,((AT1G50600_OG-PAT-1:0.1301270979,Tc07_g002000_OG-PAT-1:0.0825345496)3.2/86:0.0254760943,VITVI_LOC100250258_OG-PAT-1:0.1027705062)84.4/100:0.0255596201)89.5/99:0.0575339376)86.4/100:0.0732867459,(((AMBTR_LOC18432892_OG-PAT-3:0.1917708124,(((AT1G21450_OG-PAT-3:0.1707197702,Tc08_g012470_OG-PAT-3:0.0745549891)91.6/100:0.0482328319,(Cc10_g13150_OG-PAT-3:0.1853498456,VITVI_LOC100253954_OG-PAT-3:0.1345491603)71.4/100:0.0348550800)90.5/100:0.0557886771,VITVI_LOC100854518_OG-PAT-3:0.0745022656)65.5/99:0.0304166272)75/99:0.0154753083,((((Ma10_g17350_OG-PAT-3:0.0199639937,Ma06_g13300_OG-PAT-3:0.1089167043)19.1/90:0.0166838671,Ma03_g02280_OG-PAT-3:0.0545600295)93.1/100:0.0628150524,Os01g65900_OG-PAT-3:0.2175443863)68/95:0.0185836748,PHODA_LOC103719135_OG-PAT-3:0.0943300933)89.7/96:0.0400355838)65.2/95:0.0511019861,(((AT5G52510_OG-PAT-4:0.2391299425,Tc03_g020070_OG-PAT-4:0.1623263388)66.7/100:0.0441862641,(Cc02_g02540_OG-PAT-4:0.1971946287,VITVI_LOC100261057_OG-PAT-4:0.1622771313)86.1/100:0.0645958798)94.9/100:0.1444474866,((Ma11_g02690_OG-PAT-4:0.1810048705,((Ma04_g23420_OG-PAT-4:0.1321957311,(Ma04_g31520_OG-PAT-4:0.1168335900,Ma09_g19630_OG-PAT-4:0.1167154483)95.3/100:0.0762644729)84.4/99:0.0487345517,((Ma04_g32970_OG-PAT-4:0.0594944709,Ma05_g12570_OG-PAT-4:0.1259563495)84.9/100:0.0307299938,Ma05_g16130_OG-PAT-4:0.0667746157)77.3/100:0.0193846519)87.9/97:0.0439164000)79.7/97:0.0386957334,((Os02g45760_OG-PAT-4:0.1999891173,Os04g49110_OG-PAT-4:0.1544754290)99.9/100:0.2635462132,(PHODA_LOC103702695_OG-PAT-4:0.0590404465,PHODA_LOC103719657_OG-PAT-4:0.0530983262)87.3/100:0.0422338472)14.9/89:0.0341647767)98.6/100:0.1946594429)100/100:0.4218986578)94.9/100:0.1469176306)97.4/100:0.1793360777)96.5/99:0.1650385369,((((AMBTR_LOC18447384_OG-LS:0.3427808961,(((((Ma01_g00100_OG-LS:0.0829296260,Ma07_g16700_OG-LS:0.0590976828)96.9/100:0.1025108626,(Os02g10360_OG-LS:0.1117259943,Os06g40780_MOC1__OG-LS:0.0670276625)100/100:0.3100011100)41.8/70:0.0381318105,(Ma01_g12700_OG-LS:0.0467397967,Ma03_g11670_OG-LS:0.0385719253)0/62:0.0000020060)84.3/91:0.0215082176,(PHODA_LOC103702435_OG-LS:0.0199732396,PHODA_LOC103713574_OG-LS:0.0195477914)86.9/99:0.0204971609)89.8/92:0.0288028825,(PHODA_LOC103718946_OG-LS:0.0697726255,PHODA_LOC103722391_OG-LS:0.0397810426)50.3/99:0.0199526941)88.2/99:0.0566661598)90.1/84:0.0654801423,(Cc05_g15850_OG-LS:0.0938845570,VITVI_LOC100261722_OG-LS:0.0338224162)10.9/87:0.0144111012)85.5/88:0.0337625334,AT1G55580_LAS__OG-LS:0.2608313669)75.4/84:0.0188451815,Tc00_g007680_OG-LS:0.0160554746)100/100:0.3047524570)7.3/51:0.0262191660,(((((AMBTR_LOC18433702_OG-NSP2-Amb:0.1495122949,AMBTR_LOC18433705_OG-NSP2-Amb:0.0697112169)99.8/100:0.3966998913,(AMBTR_LOC18437110_OG-NSP2-3:0.3435001158,((Cc06_g00940_OG-NSP2-3:0.2531283012,(((Cc06_g00950_OG-NSP2-3:0.2758055369,(VITVI_LOC100854695_OG-NSP2-3:0.0220389487,VITVI_LOC104877372_OG-NSP2-3:0.0082333828)99.8/100:0.1958554543)78.5/91:0.0443222846,Tc09_g034350_OG-NSP2-3:0.3495031751)44.8/69:0.0138419201,VITVI_LOC104880018_OG-NSP2-3:0.1266208286)75/75:0.0346611451)44.8/72:0.0542319319,Tc05_g001850_OG-NSP2-3:0.1760937019)97/78:0.2651654870)99.4/100:0.4648243491)93.1/98:0.2754144701,(AMBTR_LOC18444325_OG-NSP2-2:0.2865472434,((Cc07_g17440_OG-NSP2-2:0.2332916549,VITVI_LOC100248787_OG-NSP2-2:0.1175981838)86.1/98:0.0470849195,((Os11g06180_OG-NSP2-2:0.1938043684,Os12g06540_OG-NSP2-2:0.3097556847)93.8/100:0.1688423148,PHODA_LOC103701373_OG-NSP2-2:0.1246053965)81.6/97:0.0603247035)67/99:0.0315399142)93/100:0.0929754993)46.6/81:0.0417475988,((((((AMBTR_LOC18445615_OG-HAM-II:0.2803431212,((((((Ma11_g04080_OG-HAM-II:0.0477126810,Ma08_g10950_OG-HAM-II:0.0243994877)46.4/80:0.0113455756,Ma05_g23270_OG-HAM-II:0.0622918055)71.5/78:0.0160806616,Ma11_g19440_OG-HAM-II:0.0644270870)96.1/99:0.0717246235,(PHODA_LOC103705134_OG-HAM-II:0.1211573385,PHODA_LOC103712147_OG-HAM-II:0.0371452718)99.9/100:0.1613292077)92.8/84:0.0598619868,((((Os02g44360_OG-HAM-II:0.0071021750,(Os02g44370_OG-HAM-II:0.0450618046,Os04g46860_OG-HAM-II:0.0815094025)7.6/67:0.0129136025)94.9/100:0.1176792635,Os06g01620_OG-HAM-II:0.4202240343)88.6/100:0.0956668693,Os10g40390_OG-HAM-II:0.2806856465)95.3/98:0.1419806524,(PHODA_LOC103710711_OG-HAM-II:0.0503319304,PHODA_LOC103712252_OG-HAM-II:0.0677726703)31.2/97:0.0307558808)40.1/73:0.0462858534)74.3/100:0.0158279339,((Ma04_g25650_OG-HAM-II:0.0358195880,Ma07_g06770_OG-HAM-II:0.0707782751)90/100:0.0248510335,Ma06_g38750_OG-HAM-II:0.0279597407)91.3/100:0.0555722441)97/100:0.1415689884)86/91:0.0564322047,Cc08_g12670_OG-HAM-II:0.2065804595)88.2/89:0.0628393924,(Cc02_g24390_OG-HAM-II:0.0962053240,(Tc03_g025170_OG-HAM-II:0.0863553382,VITVI_LOC100252271_OG-HAM-II:0.1173066313)74.9/99:0.0367406065)69.4/92:0.0260650889)86.5/87:0.0383955369,VITVI_LOC100267664_OG-HAM-II:0.0744528290)64.8/85:0.0412100718,(((AT2G45160_OG-HAM-II:0.0438077119,AT3G60630_OG-HAM-II:0.1793863250)100/100:0.2670327997,AT4G00150_OG-HAM-II:0.1251745476)89.9/88:0.0826212121,Tc01_g038130_OG-HAM-II:0.0560041536)79.7/85:0.0580107553)98.4/96:0.1807555496,(AMBTR_LOC18445865_OG-HAM-I:0.2572954486,((((AT4G36710_OG-HAM-I:0.2045431262,Tc01_g003560_OG-HAM-I:0.0985759832)94.7/99:0.0770978534,VITVI_LOC100251313_OG-HAM-I:0.0729769806)72.6/98:0.0716438558,Cc07_g09180_OG-HAM-I:0.1853031302)96.5/100:0.1633128011,((Ma03_g31190_OG-HAM-I:0.0661237297,(Ma04_g03560_OG-HAM-I:0.1171178439,Ma04_g07170_OG-HAM-I:0.1608836941)77.7/100:0.0148242735)98.2/100:0.1296924230,(PHODA_LOC103697926_OG-HAM-I:0.1057453083,PHODA_LOC103711304_OG-HAM-I:0.0631941665)88.4/100:0.0594383323)99.4/100:0.2494781590)94.6/100:0.1578554486)82.8/100:0.0709953696)100/100:0.5404296744)84.6/89:0.0471901314,(AMBTR_LOC18995752_OG-NSP2-1:0.1443110047,(((AT4G08250_OG-NSP2-1:0.2521866488,Tc08_g010330_OG-NSP2-1:0.0066805370)59.7/93:0.0156813382,(((Ma08_g16560_OG-NSP2-1:0.0866521833,Os03g15680_OG-NSP2-1:0.1049549215)71.7/100:0.0091442255,(PHODA_LOC103701821_OG-NSP2-1:0.0235349586,PHODA_LOC103720306_OG-NSP2-1:0.0564847081)44.6/100:0.0087108947)99.6/100:0.0947554488,VITVI_LOC100250491_OG-NSP2-1:0.0292274811)85.5/100:0.0168773368)76.7/90:0.0196246889,CC10_complement_16164152..16165708__OG-NSP2-1:0.0574645320)93.2/100:0.0824888630)97.7/100:0.1503580906)99.8/98:0.1897265190)83.7/60:0.0364403019,(((((((((AMBTR_LOC18422344_OG-DELLA-1:0.0366195661,((((AT1G14920_GAI__OG-DELLA-1:0.0218944400,AT2G01570_RGA__OG-DELLA-1:0.0144946000)91.4/100:0.0214125306,VITVI_LOC100232937_OG-DELLA-1:0.0077684840)71.7/99:0.0071627756,Tc02_g028520_OG-DELLA-1:0.0077141134)0/94:0.0000028336,Cc11_g08290_OG-DELLA-1:0.0430932343)6.4/82:0.0147010333)89.4/97:0.0210949554,(((AT1G66350_RGL1__OG-DELLA-1:0.0921667198,(AT3G03450_RGL2__OG-DELLA-1:0.0413988409,AT5G17490_RGL3__OG-DELLA-1:0.0448707660)90.6/98:0.0403428763)91.4/100:0.0386175295,Tc00_g085970_OG-DELLA-1:0.0373985003)0/92:0.0000025549,VITVI_LOC100253268_OG-DELLA-1:0.0142088218)80.1/99:0.0070432773)72.3/68:0.0068106236,Cc07_g13590_OG-DELLA-1:0.0360653543)91.9/98:0.0293170878,Ma01_g14650_OG-DELLA-1:0.0379199785)38.9/57:0.0073975384,(((((Ma10_g19630_OG-DELLA-1:0.0214734627,Ma02_g24350_OG-DELLA-1:0.0284626062)74.3/100:0.0080855906,Ma08_g17700_OG-DELLA-1:0.0071802580)84.3/100:0.0144456000,Os03g49990_GAI/SLR1__OG-DELLA-1:0.0597363448)84.3/99:0.0143366815,PHODA_LOC103721390_OG-DELLA-1:0.0071145344)85.2/95:0.0141348730,PHODA_LOC103701852_OG-DELLA-1:0.0147912290)74.3/48:0.0072946205)85.8/68:0.0482605585,((AMBTR_LOC18425039_OG-DELLA-2:0.1106283020,(Os01g45860_OG-DELLA-2:0.0725682768,Os05g49930_OG-DELLA-2:0.2612412348)98.9/100:0.1214239509)83.5/86:0.0467210127,(((Cc06_g09110_OG-DELLA-2:0.0612511177,(Tc09_g010580_OG-DELLA-2:0.0685975692,VITVI_LOC100249084_OG-DELLA-2:0.0281427848)13/99:0.0104774059)89.8/100:0.0316729454,Ma06_g36470_OG-DELLA-2:0.0533794518)80.8/98:0.0163939637,(PHODA_LOC103697278_OG-DELLA-2:0.0261691372,PHODA_LOC103721072_OG-DELLA-2:0.0302339510)87.4/98:0.0189929395)0/56:0.0000029665)97.7/93:0.1203164688)99.8/100:0.2186662807,(AMBTR_LOC18447736_OG-DLT:0.1171545290,((((AT1G63100_OG-DLT:0.2366562832,Tc03_g026770_OG-DLT:0.0781365402)50.3/66:0.0295643116,VITVI_LOC100247949_OG-DLT:0.0256990698)42.2/63:0.0574578805,Cc08_g14050_OG-DLT:0.0874662619)96/100:0.1094411217,(((Ma01_g12080_OG-DLT:0.1087111273,(Ma04_g26390_OG-DLT:0.1031982261,Ma07_g05950_OG-DLT:0.0147181691)71.4/94:0.0194274007)92.4/97:0.0613000759,Os06g03710_OG-DLT:0.2651994228)74.8/67:0.0273938691,(PHODA_LOC103698941_OG-DLT:0.0494914541,PHODA_LOC103715078_OG-DLT:0.0766471983)83.1/100:0.0312676487)94.6/96:0.0798766579)62.7/99:0.0581602402)100/100:0.4426045255)16.4/13:0.0059534555,((AMBTR_LOC18436680_OG-SCLA:0.1950188511,(((Cc00_g08580_OG-SCLA:0.0000010000,Cc08_g06100_OG-SCLA:0.0000010000)97.8/100:0.0733243073,(Tc08_g016010_OG-SCLA:0.0478478367,VITVI_LOC100242818_OG-SCLA:0.0629960558)92.1/100:0.0552109289)83.9/100:0.0496476789,(((Ma10_g10710_OG-SCLA:0.1659645201,Ma06_g19260_OG-SCLA:0.0724228107)99.5/100:0.1461991721,(Os04g35250_OG-SCLA:0.3893357573,PHODA_LOC103701394_OG-SCLA:0.0639037937)0/64:0.0017531517)61.6/72:0.0426274888,PHODA_LOC103703260_OG-SCLA:0.0918933280)96/89:0.0799622166)6.9/60:0.0242526484)99.8/100:0.3047757981,(AMBTR_LOC18445829_OG-SCL4/7:0.1412941375,((((AT3G50650_OG-SCL4/7:0.1583534640,AT5G66770_OG-SCL4/7:0.0590825688)96.3/100:0.0905295746,(Cc07_g09460_OG-SCL4/7:0.1344908605,(Tc01_g003290_OG-SCL4/7:0.0415603611,VITVI_LOC100246179_OG-SCL4/7:0.0408319591)0/81:0.0000029780)89.7/99:0.0452482090)90.5/99:0.0652379078,((Ma03_g31740_OG-SCL4/7:0.0207728312,(Ma04_g07320_OG-SCL4/7:0.1411789053,Ma07_g28380_OG-SCL4/7:0.0373813167)71.8/99:0.0297279827)94.1/99:0.0474869769,(PHODA_LOC103704239_OG-SCL4/7:0.0978461912,PHODA_LOC103707594_OG-SCL4/7:0.0357243869)88.3/100:0.0418370374)60.9/100:0.0334116307)57/99:0.0568675109,Os03g51330_OG-SCL4/7:0.1751303051)70.3/99:0.0764629251)100/100:0.3312850263)87.6/93:0.0968270893)76.3/43:0.0194491715,((((((((((((((((AMBTR_LOC18436160_OG-LISCL:0.1663993002,((AT1G07520_OG-LISCL:0.1994737297,AT2G29065_OG-LISCL:0.1378469960)100/100:0.2290870605,(PHODA_LOC103697097_OG-LISCL:0.0228064712,PHODA_LOC103704163_OG-LISCL:0.0587923658)81.3/95:0.0334876461)75.9/97:0.0131613080)85/82:0.0194628530,((Os01g62460_OG-LISCL:0.1209713696,Os04g50060_OG-LISCL:0.1757808083)5.1/63:0.0155670284,(((((Os11g04400_OG-LISCL:0.0085929478,Os12g04200_OG-LISCL:0.0000022425)99.7/100:0.2480821194,(Os11g47910_OG-LISCL:0.0288482786,Os11g47920_OG-LISCL:0.0400820777)100/100:0.2934079706)95.3/100:0.0999050004,(Os11g47870_OG-LISCL:0.0562125541,Os11g47890_OG-LISCL:0.0955990195)94.8/100:0.0737561882)55/99:0.0385936203,Os11g47900_OG-LISCL:0.2057672418)78/99:0.0408493656,Os12g38490_OG-LISCL:0.0620681199)99.1/100:0.1379590501)87.4/84:0.0265224162)83.6/73:0.0173210833,(Ma05_g08020_OG-LISCL:0.1605415432,(Ma06_g36050_OG-LISCL:0.1186829258,(Ma08_g02350_OG-LISCL:0.0150626317,Ma00_g04570_OG-LISCL:0.0874138336)88.9/100:0.0253037794)93.9/100:0.0328917174)84.6/98:0.0241561204)77.7/72:0.0188696990,(((unannoted_Os05g01970_rc__OG-LISCL:0.2165671191,unannoted2_Os05g01970_rc__OG-LISCL:0.1432354047)99.1/99:0.1809199505,PHODA_LOC103714321_OG-LISCL:0.0340412890)69.7/92:0.0069036883,PHODA_LOC103703511_OG-LISCL:0.0297801404)86.9/91:0.0254916545)71.2/96:0.0151741440,((Ma10_g02270_OG-LISCL:0.0515366270,Ma07_g15010_OG-LISCL:0.0240989794)36.8/79:0.0070103878,Ma10_g22580_OG-LISCL:0.0236815790)88.2/99:0.0222519470)50.7/84:0.0161921082,Os03g48450_OG-LISCL:0.0931001774)93.9/98:0.0599081873,((AT2G37650_OG-LISCL:0.1868758229,Tc05_g004430_OG-LISCL:0.0811677070)79.3/100:0.0702991286,(Cc06_g22670_OG-LISCL:0.1167934250,VITVI_LOC100252795_OG-LISCL:0.0936179309)50.4/99:0.0173892319)86.1/100:0.0344941463)85.1/98:0.0255649210,(Cc02_g07650_OG-LISCL:0.1259477139,(Tc10_g002720_OG-LISCL:0.0672230320,((VITVI_LOC100241120_OG-LISCL:0.0638307900,((VITVI_LOC100252951_OG-LISCL:0.1799605570,VITVI_LOC100263396_OG-LISCL:0.0768334944)95.8/100:0.0933096885,VITVI_LOC100264982_OG-LISCL:0.0657425526)77.5/98:0.0171318596)82.8/98:0.0215644376,VITVI_LOC100242700_OG-LISCL:0.0930944080)94.5/100:0.0782466352)54.5/85:0.0300498751)89.8/88:0.0342890670)94/96:0.0632013342,(Tc09_g031480_OG-LISCL:0.2486787369,Tc09_g031490_OG-LISCL:0.3079736241)39.7/70:0.0264443314)50.7/35:0.0213037609,(((((Cc01_g04280-1_OG-LISCL:0.1699363296,Cc01_g04280-2_OG-LISCL:0.0603329428)96.2/100:0.1057819209,Cc01_g04290_OG-LISCL:0.1051708167)99.9/100:0.2423460371,Cc01_g13060_OG-LISCL:0.1057593820)80.3/62:0.0689850763,Tc09_g031500_OG-LISCL:0.1152112393)56.8/62:0.0383249373,(VITVI_LOC100251782_OG-LISCL:0.0622384626,VITVI_LOC100262198_OG-LISCL:0.0777020199)93.4/97:0.0751826337)93/96:0.0785808300)84.7/76:0.0285775195,(((Cc01_g04300_OG-LISCL:0.1409149465,Cc01_g06650_OG-LISCL:0.0805498692)85/100:0.0439162523,(Cc01_g04310_OG-LISCL:0.0824699976,Cc01_g06640_OG-LISCL:0.0637657163)97.5/100:0.0857139859)94/100:0.0811597229,Cc01_g13070_OG-LISCL:0.1522124290)88.9/99:0.0517979502)77.1/15:0.0115177745,((AT1G07530_OG-LISCL:0.0772199745,AT2G29060_OG-LISCL:0.1146787953)99.9/100:0.1616532862,Tc09_g031510_OG-LISCL:0.1474683015)95.2/97:0.0838657701)0/12:0.0000022229,(VITVI_LOC100245086_OG-LISCL:0.2414369038,(VITVI_LOC100257123_OG-LISCL:0.1151620865,VITVI_LOC100267399_OG-LISCL:0.1058713557)65/98:0.0252027279)98.9/99:0.1178487170)83.6/31:0.0370340117,Tc09_g031470_OG-LISCL:0.0881250092)97.9/95:0.1696042655,(AT3G46600_OG-LISCL:0.1260842237,AT5G59450_OG-LISCL:0.1126702782)97.2/100:0.1736846608)100/100:0.5230298500,(((((((AMBTR_LOC18438696_OG-SCLB:0.0802808721,AMBTR_LOC18438702_OG-SCLB:0.0747592747)71/99:0.0258987789,AMBTR_LOC18438701_OG-SCLB:0.0459049535)82.3/99:0.0213423764,AMBTR_LOC18438698_OG-SCLB:0.0331998971)100/100:0.2630117961,(((PHODA_LOC103720661_OG-SCLB:0.0139513628,PHODA_LOC103724039_OG-SCLB:0.0069141311)91.5/100:0.0390461665,(PHODA_LOC103724040_OG-SCLB:0.0474834580,PHODA_LOC103724041_OG-SCLB:0.0596397129)28.4/96:0.0211271596)86.5/98:0.0246432028,PHODA_LOC103724038_OG-SCLB:0.0000020604)100/100:0.2882585116)79.3/97:0.0519212771,Cc01_g07010_OG-SCLB:0.2425072470)52.4/69:0.0141181412,((((Cc03_g00940_OG-SCLB:0.0283431641,Cc08_g04760_OG-SCLB:0.0781817676)99.1/100:0.1216745520,Cc03_g00950_OG-SCLB:0.0900238918)99.8/100:0.1737825294,Tc04_g029390_OG-SCLB:0.1358976688)85.1/91:0.0384902952,((Tc01_g031760_OG-SCLB:0.1635984760,VITVI_LOC100250283_OG-SCLB:0.1377258079)84.4/97:0.0579616018,Tc04_g029380_OG-SCLB:0.3256070043)0/53:0.0000029497)64.3/71:0.0137999879)95.6/98:0.1616880170,Cc03__712804..714285__OG-SCLB:0.4134355835)98.4/100:0.2471890154)90.9/75:0.1127008974)0/19:0.0000026595)79.6/42:0.0186770469,((AMBTR_LOC18433248_OG-SCL3:0.1720618128,(((((AT1G50420_OG-SCL3:0.1352759648,VITVI_LOC100253019_OG-SCL3:0.0564930196)82.5/76:0.0219725906,Cc01_g05900_OG-SCL3:0.0914711631)73.3/73:0.0079755414,Tc09_g023730_OG-SCL3:0.0536873600)89.4/99:0.0516925076,((Cc02_g29570_OG-SCL3:0.2529624639,VITVI_LOC100258442_OG-SCL3:0.0416627261)65.2/100:0.0057549331,Tc10_g000490_OG-SCL3:0.0645089341)95.8/100:0.0803697001)91.9/100:0.0798835018,((((Ma11_g05610_OG-SCL3:0.0520496148,Ma08_g09470_OG-SCL3:0.0494977171)72.3/100:0.0178469958,Ma11_g18690_OG-SCL3:0.1323574458)84.5/100:0.0441470001,PHODA_LOC103705597_OG-SCL3:0.3024614735)89.4/99:0.0608368085,((((Os01g71970_OG-SCL3:0.0892210478,(Os05g31380_OG-SCL3:0.3155750819,Os05g31420_OG-SCL3:0.4626545959)92.9/100:0.2625540497)96.4/100:0.1393447161,((Os11g04570_C-terminal__OG-SCL3:0.0072028672,Os12g04370_C-terminal__OG-SCL3:0.0000028642)97.7/100:0.1996500307,((Os11g04570_N-terminal__OG-SCL3:0.0295895452,Os12g04370_N-terminal__OG-SCL3:0.0212392018)99.7/100:0.4041802699,(Os11g04590_OG-SCL3:0.0528396587,Os12g04380_OG-SCL3:0.0000020022)99.7/100:0.4074675014)95.5/100:0.2222727193)94.7/100:0.1713342588)24/96:0.0317815098,(Tc00_g011740_OG-SCL3:0.1860252481,VITVI_LOC100263490_OG-SCL3:0.2333055012)100/100:0.5922890836)54.7/37:0.0873827226,(PHODA_LOC103696714_OG-SCL3:0.0883799292,PHODA_LOC103705075_OG-SCL3:0.0551490558)82.1/99:0.0674227317)80.8/30:0.0471612523)91/31:0.0717471052)86.1/42:0.1229904290)100/100:0.4391535184,(AMBTR_LOC18434456_OG-RAM1:0.0542145526,(((((Cc07_g01010_OG-RAM1:0.0214860048,VITVI_LOC100263422_OG-RAM1:0.0110715392)76.9/98:0.0107601971,Tc04_g004010_OG-RAM1:0.0451453243)96.3/100:0.0390214387,Ma06_g22250_OG-RAM1:0.0227241851)78.3/98:0.0142110111,Os11g31100_OG-RAM1:0.1234803385)0/1:0.0000021150,PHODA_LOC103708129_OG-RAM1:0.0372648939)96.5/99:0.0527486845)91.7/99:0.0901770011)90.1/84:0.0692498103)0/23:0.0000022005,((((AMBTR_LOC18425528_OG-SCR-3:0.1108330481,Os05g40710_OG-SCR-3:0.3830151344)98.6/100:0.1605723632,((Cc01_g18150_OG-SCR-3:0.0200142240,VITVI_LOC100263529_OG-SCR-3:0.0545592581)33.3/97:0.0089767265,Tc01_g025440_OG-SCR-3:0.0243737634)85.3/98:0.0234317425)88.6/100:0.0547262537,PHODA_LOC103721747_OG-SCR-3:0.0096482198)98.6/100:0.1686105409,((((((AMBTR_LOC18432479_OG-SCR-1:0.1034645887,(Cc05_g00010_OG-SCR-1:0.0528741247,VITVI_LOC100265598_OG-SCR-1:0.0074034472)78.4/99:0.0085868078)0/58:0.0000028970,Tc00_g017070_OG-SCR-1:0.0282773631)39.2/79:0.0071973952,AT3G54220_SCR__OG-SCR-1:0.0163511075)93.9/94:0.0288459658,((((Ma11_g18500_OG-SCR-1:0.0000010000,Ma05_g23910_OG-SCR-1:0.0000025552)76.8/100:0.0072369983,Ma08_g09130_OG-SCR-1:0.0297127003)78.7/100:0.0075315416,(Os11g03110_OG-SCR-1:0.0044103748,Os12g02870_OG-SCR-1:0.0030456108)99.3/100:0.0527088394)0/81:0.0000028486,PHODA_LOC103705904_OG-SCR-1:0.0144514622)93.7/85:0.0147989496)0/58:0.0000029413,PHODA_LOC103717883_OG-SCR-1:0.0000026146)87.6/85:0.0433600226,(((((AMBTR_LOC18443187_OG-SCR-2:0.0000026029,AMBTR_LOC18443708_OG-SCR-2:0.1314199497)99.8/100:0.1258269476,(((AT5G41920_OG-SCR-2:0.1331371935,Tc01_g017050_OG-SCR-2:0.0256137148)56.8/52:0.0110931661,VITVI_LOC100854772_OG-SCR-2:0.0188391613)70.8/52:0.0168258757,Cc05_g00060_OG-SCR-2:0.0330470938)88.8/52:0.0273477866)73.8/81:0.0097940520,(Ma04_g30070_OG-SCR-2:0.0271948407,Os07g38030_OG-SCR-2:0.0320910630)39.6/45:0.0185828914)89.6/77:0.0274334735,PHODA_LOC103714426_OG-SCR-2:0.0151571970)0/64:0.0000021470,PHODA_LOC103704547_OG-SCR-2:0.0485919055)99.3/100:0.1085423595)93.5/98:0.1055135215)99.7/100:0.2110818861)98.2/100:0.1367498797,(AMBTR_LOC18441847_OG-RAD1-1:0.2068479718,((((Cc04_complement_9518739..9520325__OG-RAD1-1:0.0624630430,Tc03_g014290_OG-RAD1-1:0.0482396037)48.3/94:0.0243828610,VITVI_LOC100263271_OG-RAD1-1:0.0324938644)87.2/34:0.0203501013,(Ma08_g01100_OG-RAD1-1:0.0324427662,(Os01g67650_OG-RAD1-1:0.2253561256,PHODA_LOC103714497_OG-RAD1-1:0.0337623045)63/100:0.0280558907)89.5/100:0.0309470883)66.5/34:0.0109533999,(Cc11_g16400_OG-RAD1-1:0.1656408764,(Tc02_g026050_OG-RAD1-1:0.0854816541,VITVI_LOC100256348_OG-RAD1-1:0.1289628912)47.8/33:0.0085787004)79.9/34:0.0211903315)96.2/100:0.1116964736)98.9/100:0.1578607014)99.5/100:0.1751821612,VITVI_LOC100262121_OG-RAD1-2:0.0505668128)85.6/99:0.0319548234,Tc00_g064930_OG-RAD1-2:0.0662282481)49.6/94:0.0085066032,PHODA_LOC103711460_OG-RAD1-2:0.1335819146);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -38991.653201
+Robinson-Foulds distance between ML tree and consensus tree: 46
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--AMBTR_LOC18421496_OG-RAD1-2
+|
+|                                                  +-------AMBTR_LOC18421842_OG-SCL32-1
+|                                               +--| (99)
+|                                               |  |     +---AT3G49950_OG-SCL32-1
+|                                               |  |  +--| (95)
+|                                               |  |  |  |     +--Cc07_g06890_OG-SCL32-1
+|                                               |  |  |  |  +--| (100)
+|                                               |  |  |  |  |  +--VITVI_LOC100252691_OG-SCL32-1
+|                                               |  |  |  +--| (99)
+|                                               |  |  |     +--Tc01_g006290_OG-SCL32-1
+|                                               |  +--| (94)
+|                                               |     |        +--Ma10_g11650_OG-SCL32-1
+|                                               |     |     +--| (92)
+|                                               |     |     |  +--Ma06_g18350_OG-SCL32-1
+|                                               |     |  +--| (100)
+|                                               |     |  |  +--Ma06_g09430_OG-SCL32-1
+|                                               |     +--| (99)
+|                                               |        |     +--Os07g40020_OG-SCL32-1
+|                                               |        |  +--| (58)
+|                                               |        |  |  +--PHODA_LOC103695866_OG-SCL32-1
+|                                               |        +--| (92)
+|                                               |           +--PHODA_LOC103705332_OG-SCL32-1
+|                                        +------| (99)
+|                                        |      |  +--AMBTR_LOC18440973_OG-SCL32-2
+|                                        |      +--| (99)
+|                                        |         |        +--Cc05_g05360_OG-SCL32-2
+|                                        |         |     +--| (100)
+|                                        |         |     |  +--Cc07_g10300_OG-SCL32-2
+|                                        |         |  +--| (100)
+|                                        |         |  |  |  +--Tc02_g014350_OG-SCL32-2
+|                                        |         |  |  +--| (100)
+|                                        |         |  |     +--VITVI_LOC100248290_OG-SCL32-2
+|                                        |         +--| (100)
+|                                        |            |  +--Ma06_g25650_OG-SCL32-2
+|                                        |            +--| (100)
+|                                        |               |  +------Os05g42130_OG-SCL32-2
+|                                        |               +--| (100)
+|                                        |                  +--PHODA_LOC103723876_OG-SCL32-2
+|                                     +--| (94)
+|                                     |  |               +-----AMBTR_LOC18439455_OG-NSP1
+|                                     |  +---------------| (100)
+|                                     |                  |           +-----AT3G13840_OG-NSP1
+|                                     |                  |        +--| (94)
+|                                     |                  |        |  |  +--Tc00_g013310_OG-NSP1
+|                                     |                  |        |  +--| (96)
+|                                     |                  |        |     +--VITVI_LOC100261706_OG-NSP1
+|                                     |                  |     +--| (96)
+|                                     |                  |     |  +--Cc04_g01330_OG-NSP1
+|                                     |                  +-----| (100)
+|                                     |                        |  +--Ma10_g17600_OG-NSP1
+|                                     |                        +--| (100)
+|                                     |                           |  +-----Os03g29480_OG-NSP1
+|                                     |                           +--| (99)
+|                                     |                              |  +--PHODA_LOC103712559_OG-NSP1
+|                                     |                              +--| (100)
+|                                     |                                 +--PHODA_LOC103716290_OG-NSP1
+|                            +--------| (100)
+|                            |        |         +------AMBTR_LOC18430893_OG-SHR-1
+|                            |        |      +--| (52)
+|                            |        |      |  |  +--Ma01_g15900_OG-SHR-1
+|                            |        |      |  +--| (99)
+|                            |        |      |     |     +--Ma04_g17020_OG-SHR-1
+|                            |        |      |     |  +--| (49)
+|                            |        |      |     |  |  +--Ma08_g31390_OG-SHR-1
+|                            |        |      |     +--| (89)
+|                            |        |      |        |     +--Os03g31880_OG-SHR-1
+|                            |        |      |        |  +--| (100)
+|                            |        |      |        |  |  +--Os07g39820_OG-SHR-1
+|                            |        |      |        +--| (49)
+|                            |        |      |           |  +--PHODA_LOC103705312_OG-SHR-1
+|                            |        |      |           +--| (51)
+|                            |        |      |              +--PHODA_LOC103716950_OG-SHR-1
+|                            |        |   +--| (95)
+|                            |        |   |  |  +--AT4G37650_SHR__OG-SHR-1
+|                            |        |   |  +--| (100)
+|                            |        |   |     |  +--Cc07_g07090_OG-SHR-1
+|                            |        |   |     +--| (100)
+|                            |        |   |        |  +--Tc01_g006550_OG-SHR-1
+|                            |        |   |        +--| (100)
+|                            |        |   |           +--VITVI_LOC100263197_OG-SHR-1
+|                            |        +---| (95)
+|                            |            |  +-------AMBTR_LOC18448723_OG-SHR-2
+|                            |            +--| (72)
+|                            |               |           +--Cc03_g12280_OG-SHR-2
+|                            |               |        +--| (95)
+|                            |               |        |  +--Tc04_g019740_OG-SHR-2
+|                            |               |     +--| (100)
+|                            |               |     |  +--VITVI_LOC100854487_OG-SHR-2
+|                            |               |  +--| (87)
+|                            |               |  |  |     +---Ma10_g16450_OG-SHR-2
+|                            |               |  |  |  +--| (87)
+|                            |               |  |  |  |  +--Ma09_g20690_OG-SHR-2
+|                            |               |  |  +--| (85)
+|                            |               |  |     +--Ma09_g02320_OG-SHR-2
+|                            |               +--| (99)
+|                            |                  |  +--PHODA_LOC103708579_OG-SHR-2
+|                            |                  +--| (97)
+|                            |                     +--PHODA_LOC103715985_OG-SHR-2
+|                        +---| (99)
+|                        |   |      +--AMBTR_LOC18427652_OG-PAT-1
+|                        |   |   +--| (100)
+|                        |   |   |  |        +--AMBTR_LOC18440964_OG-PAT-2
+|                        |   |   |  |     +--| (100)
+|                        |   |   |  |     |  |     +--Cc05_g13080_OG-PAT-2
+|                        |   |   |  |     |  |  +--| (100)
+|                        |   |   |  |     |  |  |  |  +--Tc07_g005270_OG-PAT-2
+|                        |   |   |  |     |  |  |  +--| (100)
+|                        |   |   |  |     |  |  |     +--VITVI_LOC100267541_OG-PAT-2
+|                        |   |   |  |     |  +--| (100)
+|                        |   |   |  |     |     |                 +--Ma06_g25670_OG-PAT-2
+|                        |   |   |  |     |     |              +--| (71)
+|                        |   |   |  |     |     |              |  +--Ma09_g25150_OG-PAT-2
+|                        |   |   |  |     |     |           +--| (72)
+|                        |   |   |  |     |     |           |  +--Ma09_g11650_OG-PAT-2
+|                        |   |   |  |     |     |        +--| (72)
+|                        |   |   |  |     |     |        |  +--Ma08_g03530_OG-PAT-2
+|                        |   |   |  |     |     |     +--| (70)
+|                        |   |   |  |     |     |     |  +--PHODA_LOC103696316_OG-PAT-2
+|                        |   |   |  |     |     |  +--| (71)
+|                        |   |   |  |     |     |  |  +--PHODA_LOC103712632_OG-PAT-2
+|                        |   |   |  |     |     +--| (100)
+|                        |   |   |  |     |        +--Os07g36170_CIGR1__OG-PAT-2
+|                        |   |   |  |  +--| (89)
+|                        |   |   |  |  |  |                 +--AT2G04890_OG-PAT-1
+|                        |   |   |  |  |  |              +--| (96)
+|                        |   |   |  |  |  |              |  |  +--AT5G48150_PAT1__OG-PAT-1
+|                        |   |   |  |  |  |              |  +--| (95)
+|                        |   |   |  |  |  |              |     +--Tc01_g018470_OG-PAT-1
+|                        |   |   |  |  |  |           +--| (100)
+|                        |   |   |  |  |  |           |  +--VITVI_LOC100261403_OG-PAT-1
+|                        |   |   |  |  |  |        +--| (100)
+|                        |   |   |  |  |  |        |  +--Cc00_g06820_OG-PAT-1
+|                        |   |   |  |  |  |     +--| (64)
+|                        |   |   |  |  |  |     |  |        +-----AT4G17230_OG-PAT-1
+|                        |   |   |  |  |  |     |  |     +--| (100)
+|                        |   |   |  |  |  |     |  |     |  +--Tc06_g020560_OG-PAT-1
+|                        |   |   |  |  |  |     |  |  +--| (100)
+|                        |   |   |  |  |  |     |  |  |  +--VITVI_LOC100245041_OG-PAT-1
+|                        |   |   |  |  |  |     |  +--| (100)
+|                        |   |   |  |  |  |     |     +--Cc09_g00640_OG-PAT-1
+|                        |   |   |  |  |  |  +--| (62)
+|                        |   |   |  |  |  |  |  |        +--Ma04_g07000_OG-PAT-1
+|                        |   |   |  |  |  |  |  |     +--| (100)
+|                        |   |   |  |  |  |  |  |     |  +--Ma04_g11040_OG-PAT-1
+|                        |   |   |  |  |  |  |  |  +--| (79)
+|                        |   |   |  |  |  |  |  |  |  +--Ma01_g22010_OG-PAT-1
+|                        |   |   |  |  |  |  |  +--| (100)
+|                        |   |   |  |  |  |  |     |     +---Os07g39470_CIGR2__OG-PAT-1
+|                        |   |   |  |  |  |  |     |  +--| (97)
+|                        |   |   |  |  |  |  |     |  |  +--PHODA_LOC103700863_OG-PAT-1
+|                        |   |   |  |  |  |  |     +--| (71)
+|                        |   |   |  |  |  |  |        +--PHODA_LOC103714936_OG-PAT-1
+|                        |   |   |  |  |  +--| (90)
+|                        |   |   |  |  |     |  +--Os03g09280_OG-PAT-1
+|                        |   |   |  |  |     +--| (100)
+|                        |   |   |  |  |        +--Os10g22430_OG-PAT-1
+|                        |   |   |  +--| (99)
+|                        |   |   |     |     +--AT1G50600_OG-PAT-1
+|                        |   |   |     |  +--| (86)
+|                        |   |   |     |  |  +--Tc07_g002000_OG-PAT-1
+|                        |   |   |     +--| (100)
+|                        |   |   |        +--VITVI_LOC100250258_OG-PAT-1
+|                        |   +---| (100)
+|                        |       |        +---AMBTR_LOC18432892_OG-PAT-3
+|                        |       |     +--| (99)
+|                        |       |     |  |        +---AT1G21450_OG-PAT-3
+|                        |       |     |  |     +--| (100)
+|                        |       |     |  |     |  +--Tc08_g012470_OG-PAT-3
+|                        |       |     |  |  +--| (100)
+|                        |       |     |  |  |  |  +---Cc10_g13150_OG-PAT-3
+|                        |       |     |  |  |  +--| (100)
+|                        |       |     |  |  |     +--VITVI_LOC100253954_OG-PAT-3
+|                        |       |     |  +--| (99)
+|                        |       |     |     +--VITVI_LOC100854518_OG-PAT-3
+|                        |       |  +--| (95)
+|                        |       |  |  |           +--Ma10_g17350_OG-PAT-3
+|                        |       |  |  |        +--| (90)
+|                        |       |  |  |        |  +--Ma06_g13300_OG-PAT-3
+|                        |       |  |  |     +--| (100)
+|                        |       |  |  |     |  +--Ma03_g02280_OG-PAT-3
+|                        |       |  |  |  +--| (95)
+|                        |       |  |  |  |  +----Os01g65900_OG-PAT-3
+|                        |       |  |  +--| (96)
+|                        |       |  |     +--PHODA_LOC103719135_OG-PAT-3
+|                        |       +--| (100)
+|                        |          |               +----AT5G52510_OG-PAT-4
+|                        |          |            +--| (100)
+|                        |          |            |  +---Tc03_g020070_OG-PAT-4
+|                        |          |         +--| (100)
+|                        |          |         |  |  +---Cc02_g02540_OG-PAT-4
+|                        |          |         |  +--| (100)
+|                        |          |         |     +---VITVI_LOC100261057_OG-PAT-4
+|                        |          +---------| (100)
+|                        |                    |      +---Ma11_g02690_OG-PAT-4
+|                        |                    |   +--| (97)
+|                        |                    |   |  |     +--Ma04_g23420_OG-PAT-4
+|                        |                    |   |  |  +--| (99)
+|                        |                    |   |  |  |  |  +--Ma04_g31520_OG-PAT-4
+|                        |                    |   |  |  |  +--| (100)
+|                        |                    |   |  |  |     +--Ma09_g19630_OG-PAT-4
+|                        |                    |   |  +--| (97)
+|                        |                    |   |     |     +--Ma04_g32970_OG-PAT-4
+|                        |                    |   |     |  +--| (100)
+|                        |                    |   |     |  |  +--Ma05_g12570_OG-PAT-4
+|                        |                    |   |     +--| (100)
+|                        |                    |   |        +--Ma05_g16130_OG-PAT-4
+|                        |                    +---| (100)
+|                        |                        |        +---Os02g45760_OG-PAT-4
+|                        |                        |  +-----| (100)
+|                        |                        |  |     +--Os04g49110_OG-PAT-4
+|                        |                        +--| (89)
+|                        |                           |  +--PHODA_LOC103702695_OG-PAT-4
+|                        |                           +--| (100)
+|                        |                              +--PHODA_LOC103719657_OG-PAT-4
+|                     +--| (51)
+|                     |  |               +-------AMBTR_LOC18447384_OG-LS
+|                     |  |            +--| (84)
+|                     |  |            |  |              +--Ma01_g00100_OG-LS
+|                     |  |            |  |           +--| (100)
+|                     |  |            |  |           |  +--Ma07_g16700_OG-LS
+|                     |  |            |  |        +--| (70)
+|                     |  |            |  |        |  |      +--Os02g10360_OG-LS
+|                     |  |            |  |        |  +------| (100)
+|                     |  |            |  |        |         +--Os06g40780_MOC1__OG-LS
+|                     |  |            |  |     +--| (91)
+|                     |  |            |  |     |  |  +--Ma01_g12700_OG-LS
+|                     |  |            |  |     |  +--| (62)
+|                     |  |            |  |     |     +--Ma03_g11670_OG-LS
+|                     |  |            |  |  +--| (92)
+|                     |  |            |  |  |  |  +--PHODA_LOC103702435_OG-LS
+|                     |  |            |  |  |  +--| (99)
+|                     |  |            |  |  |     +--PHODA_LOC103713574_OG-LS
+|                     |  |            |  +--| (99)
+|                     |  |            |     |  +--PHODA_LOC103718946_OG-LS
+|                     |  |            |     +--| (99)
+|                     |  |            |        +--PHODA_LOC103722391_OG-LS
+|                     |  |         +--| (88)
+|                     |  |         |  |  +--Cc05_g15850_OG-LS
+|                     |  |         |  +--| (87)
+|                     |  |         |     +--VITVI_LOC100261722_OG-LS
+|                     |  |      +--| (84)
+|                     |  |      |  +-----AT1G55580_LAS__OG-LS
+|                     |  +------| (100)
+|                     |         +--Tc00_g007680_OG-LS
+|                  +--| (60)
+|                  |  |                        +--AMBTR_LOC18433702_OG-NSP2-Amb
+|                  |  |               +--------| (100)
+|                  |  |               |        +--AMBTR_LOC18433705_OG-NSP2-Amb
+|                  |  |         +-----| (98)
+|                  |  |         |     |          +-------AMBTR_LOC18437110_OG-NSP2-3
+|                  |  |         |     +----------| (100)
+|                  |  |         |                |        +-----Cc06_g00940_OG-NSP2-3
+|                  |  |         |                |     +--| (72)
+|                  |  |         |                |     |  |        +-----Cc06_g00950_OG-NSP2-3
+|                  |  |         |                |     |  |     +--| (91)
+|                  |  |         |                |     |  |     |  |   +--VITVI_LOC100854695_OG-NSP2-3
+|                  |  |         |                |     |  |     |  +---| (100)
+|                  |  |         |                |     |  |     |      +--VITVI_LOC104877372_OG-NSP2-3
+|                  |  |         |                |     |  |  +--| (69)
+|                  |  |         |                |     |  |  |  +-------Tc09_g034350_OG-NSP2-3
+|                  |  |         |                |     |  +--| (75)
+|                  |  |         |                |     |     +--VITVI_LOC104880018_OG-NSP2-3
+|                  |  |         |                +-----| (78)
+|                  |  |         |                      +---Tc05_g001850_OG-NSP2-3
+|                  |  |      +--| (81)
+|                  |  |      |  |  +------AMBTR_LOC18444325_OG-NSP2-2
+|                  |  |      |  +--| (100)
+|                  |  |      |     |     +----Cc07_g17440_OG-NSP2-2
+|                  |  |      |     |  +--| (98)
+|                  |  |      |     |  |  +--VITVI_LOC100248787_OG-NSP2-2
+|                  |  |      |     +--| (99)
+|                  |  |      |        |      +---Os11g06180_OG-NSP2-2
+|                  |  |      |        |  +---| (100)
+|                  |  |      |        |  |   +------Os12g06540_OG-NSP2-2
+|                  |  |      |        +--| (97)
+|                  |  |      |           +--PHODA_LOC103701373_OG-NSP2-2
+|                  |  |   +--| (89)
+|                  |  |   |  |                            +-----AMBTR_LOC18445615_OG-HAM-II
+|                  |  |   |  |                         +--| (91)
+|                  |  |   |  |                         |  |                 +--Ma11_g04080_OG-HAM-II
+|                  |  |   |  |                         |  |              +--| (80)
+|                  |  |   |  |                         |  |              |  +--Ma08_g10950_OG-HAM-II
+|                  |  |   |  |                         |  |           +--| (78)
+|                  |  |   |  |                         |  |           |  +--Ma05_g23270_OG-HAM-II
+|                  |  |   |  |                         |  |        +--| (99)
+|                  |  |   |  |                         |  |        |  +--Ma11_g19440_OG-HAM-II
+|                  |  |   |  |                         |  |     +--| (84)
+|                  |  |   |  |                         |  |     |  |  +--PHODA_LOC103705134_OG-HAM-II
+|                  |  |   |  |                         |  |     |  +--| (100)
+|                  |  |   |  |                         |  |     |     +--PHODA_LOC103712147_OG-HAM-II
+|                  |  |   |  |                         |  |  +--| (100)
+|                  |  |   |  |                         |  |  |  |           +--Os02g44360_OG-HAM-II
+|                  |  |   |  |                         |  |  |  |        +--| (100)
+|                  |  |   |  |                         |  |  |  |        |  |  +--Os02g44370_OG-HAM-II
+|                  |  |   |  |                         |  |  |  |        |  +--| (67)
+|                  |  |   |  |                         |  |  |  |        |     +--Os04g46860_OG-HAM-II
+|                  |  |   |  |                         |  |  |  |     +--| (100)
+|                  |  |   |  |                         |  |  |  |     |  +---------Os06g01620_OG-HAM-II
+|                  |  |   |  |                         |  |  |  |  +--| (98)
+|                  |  |   |  |                         |  |  |  |  |  +-----Os10g40390_OG-HAM-II
+|                  |  |   |  |                         |  |  |  +--| (73)
+|                  |  |   |  |                         |  |  |     |  +--PHODA_LOC103710711_OG-HAM-II
+|                  |  |   |  |                         |  |  |     +--| (97)
+|                  |  |   |  |                         |  |  |        +--PHODA_LOC103712252_OG-HAM-II
+|                  |  |   |  |                         |  +--| (100)
+|                  |  |   |  |                         |     |     +--Ma04_g25650_OG-HAM-II
+|                  |  |   |  |                         |     |  +--| (100)
+|                  |  |   |  |                         |     |  |  +--Ma07_g06770_OG-HAM-II
+|                  |  |   |  |                         |     +--| (100)
+|                  |  |   |  |                         |        +--Ma06_g38750_OG-HAM-II
+|                  |  |   |  |                      +--| (89)
+|                  |  |   |  |                      |  +----Cc08_g12670_OG-HAM-II
+|                  |  |   |  |                   +--| (87)
+|                  |  |   |  |                   |  |  +--Cc02_g24390_OG-HAM-II
+|                  |  |   |  |                   |  +--| (92)
+|                  |  |   |  |                   |     |  +--Tc03_g025170_OG-HAM-II
+|                  |  |   |  |                   |     +--| (99)
+|                  |  |   |  |                   |        +--VITVI_LOC100252271_OG-HAM-II
+|                  |  |   |  |                +--| (85)
+|                  |  |   |  |                |  +--VITVI_LOC100267664_OG-HAM-II
+|                  |  |   |  |            +---| (96)
+|                  |  |   |  |            |   |           +--AT2G45160_OG-HAM-II
+|                  |  |   |  |            |   |     +-----| (100)
+|                  |  |   |  |            |   |     |     +---AT3G60630_OG-HAM-II
+|                  |  |   |  |            |   |  +--| (88)
+|                  |  |   |  |            |   |  |  +--AT4G00150_OG-HAM-II
+|                  |  |   |  |            |   +--| (85)
+|                  |  |   |  |            |      +--Tc01_g038130_OG-HAM-II
+|                  |  |   |  +------------| (100)
+|                  |  |   |               |  +-----AMBTR_LOC18445865_OG-HAM-I
+|                  |  |   |               +--| (100)
+|                  |  |   |                  |            +----AT4G36710_OG-HAM-I
+|                  |  |   |                  |         +--| (99)
+|                  |  |   |                  |         |  +--Tc01_g003560_OG-HAM-I
+|                  |  |   |                  |      +--| (98)
+|                  |  |   |                  |      |  +--VITVI_LOC100251313_OG-HAM-I
+|                  |  |   |                  |  +---| (100)
+|                  |  |   |                  |  |   +---Cc07_g09180_OG-HAM-I
+|                  |  |   |                  +--| (100)
+|                  |  |   |                     |        +--Ma03_g31190_OG-HAM-I
+|                  |  |   |                     |     +--| (100)
+|                  |  |   |                     |     |  |  +--Ma04_g03560_OG-HAM-I
+|                  |  |   |                     |     |  +--| (100)
+|                  |  |   |                     |     |     +--Ma04_g07170_OG-HAM-I
+|                  |  |   |                     +-----| (100)
+|                  |  |   |                           |  +--PHODA_LOC103697926_OG-HAM-I
+|                  |  |   |                           +--| (100)
+|                  |  |   |                              +--PHODA_LOC103711304_OG-HAM-I
+|                  |  +---| (98)
+|                  |      |  +--AMBTR_LOC18995752_OG-NSP2-1
+|                  |      +--| (100)
+|                  |         |        +-----AT4G08250_OG-NSP2-1
+|                  |         |     +--| (93)
+|                  |         |     |  +--Tc08_g010330_OG-NSP2-1
+|                  |         |  +--| (90)
+|                  |         |  |  |        +--Ma08_g16560_OG-NSP2-1
+|                  |         |  |  |     +--| (100)
+|                  |         |  |  |     |  +--Os03g15680_OG-NSP2-1
+|                  |         |  |  |  +--| (100)
+|                  |         |  |  |  |  |  +--PHODA_LOC103701821_OG-NSP2-1
+|                  |         |  |  |  |  +--| (100)
+|                  |         |  |  |  |     +--PHODA_LOC103720306_OG-NSP2-1
+|                  |         |  |  +--| (100)
+|                  |         |  |     +--VITVI_LOC100250491_OG-NSP2-1
+|                  |         +--| (100)
+|                  |            +--CC10_complement_16164152..16165708__OG-NSP2-1
+|               +--| (13)
+|               |  |                                              +---AMBTR_LOC18436160_OG-LISCL
+|               |  |                                           +--| (82)
+|               |  |                                           |  |       +---AT1G07520_OG-LISCL
+|               |  |                                           |  |  +----| (100)
+|               |  |                                           |  |  |    +--AT2G29065_OG-LISCL
+|               |  |                                           |  +--| (97)
+|               |  |                                           |     |  +--PHODA_LOC103697097_OG-LISCL
+|               |  |                                           |     +--| (95)
+|               |  |                                           |        +--PHODA_LOC103704163_OG-LISCL
+|               |  |                                        +--| (73)
+|               |  |                                        |  |     +--Os01g62460_OG-LISCL
+|               |  |                                        |  |  +--| (63)
+|               |  |                                        |  |  |  +---Os04g50060_OG-LISCL
+|               |  |                                        |  +--| (84)
+|               |  |                                        |     |                 +--Os11g04400_OG-LISCL
+|               |  |                                        |     |           +-----| (100)
+|               |  |                                        |     |           |     +--Os12g04200_OG-LISCL
+|               |  |                                        |     |        +--| (100)
+|               |  |                                        |     |        |  |      +--Os11g47910_OG-LISCL
+|               |  |                                        |     |        |  +------| (100)
+|               |  |                                        |     |        |         +--Os11g47920_OG-LISCL
+|               |  |                                        |     |     +--| (99)
+|               |  |                                        |     |     |  |  +--Os11g47870_OG-LISCL
+|               |  |                                        |     |     |  +--| (100)
+|               |  |                                        |     |     |     +--Os11g47890_OG-LISCL
+|               |  |                                        |     |  +--| (99)
+|               |  |                                        |     |  |  +----Os11g47900_OG-LISCL
+|               |  |                                        |     +--| (100)
+|               |  |                                        |        +--Os12g38490_OG-LISCL
+|               |  |                                     +--| (72)
+|               |  |                                     |  |  +--Ma05_g08020_OG-LISCL
+|               |  |                                     |  +--| (98)
+|               |  |                                     |     |  +--Ma06_g36050_OG-LISCL
+|               |  |                                     |     +--| (100)
+|               |  |                                     |        |  +--Ma08_g02350_OG-LISCL
+|               |  |                                     |        +--| (100)
+|               |  |                                     |           +--Ma00_g04570_OG-LISCL
+|               |  |                                  +--| (96)
+|               |  |                                  |  |         +----unannoted_Os05g01970_rc__OG-LISCL
+|               |  |                                  |  |     +---| (99)
+|               |  |                                  |  |     |   +--unannoted2_Os05g01970_rc__OG-LISCL
+|               |  |                                  |  |  +--| (92)
+|               |  |                                  |  |  |  +--PHODA_LOC103714321_OG-LISCL
+|               |  |                                  |  +--| (91)
+|               |  |                                  |     +--PHODA_LOC103703511_OG-LISCL
+|               |  |                               +--| (84)
+|               |  |                               |  |     +--Ma10_g02270_OG-LISCL
+|               |  |                               |  |  +--| (79)
+|               |  |                               |  |  |  +--Ma07_g15010_OG-LISCL
+|               |  |                               |  +--| (99)
+|               |  |                               |     +--Ma10_g22580_OG-LISCL
+|               |  |                            +--| (98)
+|               |  |                            |  +--Os03g48450_OG-LISCL
+|               |  |                         +--| (98)
+|               |  |                         |  |     +---AT2G37650_OG-LISCL
+|               |  |                         |  |  +--| (100)
+|               |  |                         |  |  |  +--Tc05_g004430_OG-LISCL
+|               |  |                         |  +--| (100)
+|               |  |                         |     |  +--Cc06_g22670_OG-LISCL
+|               |  |                         |     +--| (99)
+|               |  |                         |        +--VITVI_LOC100252795_OG-LISCL
+|               |  |                      +--| (96)
+|               |  |                      |  |  +--Cc02_g07650_OG-LISCL
+|               |  |                      |  +--| (88)
+|               |  |                      |     |  +--Tc10_g002720_OG-LISCL
+|               |  |                      |     +--| (85)
+|               |  |                      |        |     +--VITVI_LOC100241120_OG-LISCL
+|               |  |                      |        |  +--| (98)
+|               |  |                      |        |  |  |     +---VITVI_LOC100252951_OG-LISCL
+|               |  |                      |        |  |  |  +--| (100)
+|               |  |                      |        |  |  |  |  +--VITVI_LOC100263396_OG-LISCL
+|               |  |                      |        |  |  +--| (98)
+|               |  |                      |        |  |     +--VITVI_LOC100264982_OG-LISCL
+|               |  |                      |        +--| (100)
+|               |  |                      |           +--VITVI_LOC100242700_OG-LISCL
+|               |  |                   +--| (76)
+|               |  |                   |  |                   +---Cc01_g04280-1_OG-LISCL
+|               |  |                   |  |                +--| (100)
+|               |  |                   |  |                |  +--Cc01_g04280-2_OG-LISCL
+|               |  |                   |  |           +----| (100)
+|               |  |                   |  |           |    +--Cc01_g04290_OG-LISCL
+|               |  |                   |  |        +--| (62)
+|               |  |                   |  |        |  +--Cc01_g13060_OG-LISCL
+|               |  |                   |  |     +--| (62)
+|               |  |                   |  |     |  +--Tc09_g031500_OG-LISCL
+|               |  |                   |  |  +--| (96)
+|               |  |                   |  |  |  |  +--VITVI_LOC100251782_OG-LISCL
+|               |  |                   |  |  |  +--| (97)
+|               |  |                   |  |  |     +--VITVI_LOC100262198_OG-LISCL
+|               |  |                   |  +--| (36)
+|               |  |                   |     |  +-----Tc09_g031480_OG-LISCL
+|               |  |                   |     +--| (70)
+|               |  |                   |        +------Tc09_g031490_OG-LISCL
+|               |  |               +---| (95)
+|               |  |               |   |            +--AT1G07530_OG-LISCL
+|               |  |               |   |        +---| (100)
+|               |  |               |   |        |   +--AT2G29060_OG-LISCL
+|               |  |               |   |     +--| (97)
+|               |  |               |   |     |  +--Tc09_g031510_OG-LISCL
+|               |  |               |   |  +--| (55)
+|               |  |               |   |  |  |  +--Tc09_g031470_OG-LISCL
+|               |  |               |   |  |  +--| (47)
+|               |  |               |   |  |     |  +-----VITVI_LOC100245086_OG-LISCL
+|               |  |               |   |  |     +--| (99)
+|               |  |               |   |  |        |  +--VITVI_LOC100257123_OG-LISCL
+|               |  |               |   |  |        +--| (98)
+|               |  |               |   |  |           +--VITVI_LOC100267399_OG-LISCL
+|               |  |               |   +--| (52)
+|               |  |               |      |        +--Cc01_g04300_OG-LISCL
+|               |  |               |      |     +--| (100)
+|               |  |               |      |     |  +--Cc01_g06650_OG-LISCL
+|               |  |               |      |  +--| (100)
+|               |  |               |      |  |  |  +--Cc01_g04310_OG-LISCL
+|               |  |               |      |  |  +--| (100)
+|               |  |               |      |  |     +--Cc01_g06640_OG-LISCL
+|               |  |               |      +--| (99)
+|               |  |               |         +--Cc01_g13070_OG-LISCL
+|               |  |  +------------| (100)
+|               |  |  |            |  +--AT3G46600_OG-LISCL
+|               |  |  |            +--| (100)
+|               |  |  |               +--AT5G59450_OG-LISCL
+|               |  +--| (75)
+|               |     |                          +--AMBTR_LOC18438696_OG-SCLB
+|               |     |                       +--| (99)
+|               |     |                       |  +--AMBTR_LOC18438702_OG-SCLB
+|               |     |                    +--| (99)
+|               |     |                    |  +--AMBTR_LOC18438701_OG-SCLB
+|               |     |              +-----| (100)
+|               |     |              |     +--AMBTR_LOC18438698_OG-SCLB
+|               |     |           +--| (97)
+|               |     |           |  |            +--PHODA_LOC103720661_OG-SCLB
+|               |     |           |  |         +--| (100)
+|               |     |           |  |         |  +--PHODA_LOC103724039_OG-SCLB
+|               |     |           |  |      +--| (98)
+|               |     |           |  |      |  |  +--PHODA_LOC103724040_OG-SCLB
+|               |     |           |  |      |  +--| (96)
+|               |     |           |  |      |     +--PHODA_LOC103724041_OG-SCLB
+|               |     |           |  +------| (100)
+|               |     |           |         +--PHODA_LOC103724038_OG-SCLB
+|               |     |        +--| (69)
+|               |     |        |  +----Cc01_g07010_OG-SCLB
+|               |     |     +--| (98)
+|               |     |     |  |            +--Cc03_g00940_OG-SCLB
+|               |     |     |  |         +--| (100)
+|               |     |     |  |         |  +--Cc08_g04760_OG-SCLB
+|               |     |     |  |     +---| (100)
+|               |     |     |  |     |   +--Cc03_g00950_OG-SCLB
+|               |     |     |  |  +--| (91)
+|               |     |     |  |  |  +--Tc04_g029390_OG-SCLB
+|               |     |     |  +--| (71)
+|               |     |     |     |     +---Tc01_g031760_OG-SCLB
+|               |     |     |     |  +--| (97)
+|               |     |     |     |  |  +--VITVI_LOC100250283_OG-SCLB
+|               |     |     |     +--| (53)
+|               |     |     |        +-------Tc04_g029380_OG-SCLB
+|               |     +-----| (100)
+|               |           +---------Cc03__712804..714285__OG-SCLB
+|            +--| (27)
+|            |  |                         +--AMBTR_LOC18422344_OG-DELLA-1
+|            |  |                      +--| (97)
+|            |  |                      |  |           +--AT1G14920_GAI__OG-DELLA-1
+|            |  |                      |  |        +--| (100)
+|            |  |                      |  |        |  +--AT2G01570_RGA__OG-DELLA-1
+|            |  |                      |  |     +--| (99)
+|            |  |                      |  |     |  +--VITVI_LOC100232937_OG-DELLA-1
+|            |  |                      |  |  +--| (94)
+|            |  |                      |  |  |  +--Tc02_g028520_OG-DELLA-1
+|            |  |                      |  +--| (82)
+|            |  |                      |     +--Cc11_g08290_OG-DELLA-1
+|            |  |                   +--| (68)
+|            |  |                   |  |        +--AT1G66350_RGL1__OG-DELLA-1
+|            |  |                   |  |     +--| (100)
+|            |  |                   |  |     |  |  +--AT3G03450_RGL2__OG-DELLA-1
+|            |  |                   |  |     |  +--| (98)
+|            |  |                   |  |     |     +--AT5G17490_RGL3__OG-DELLA-1
+|            |  |                   |  |  +--| (92)
+|            |  |                   |  |  |  +--Tc00_g085970_OG-DELLA-1
+|            |  |                   |  +--| (99)
+|            |  |                   |     +--VITVI_LOC100253268_OG-DELLA-1
+|            |  |                +--| (98)
+|            |  |                |  +--Cc07_g13590_OG-DELLA-1
+|            |  |             +--| (57)
+|            |  |             |  +--Ma01_g14650_OG-DELLA-1
+|            |  |          +--| (68)
+|            |  |          |  |              +--Ma10_g19630_OG-DELLA-1
+|            |  |          |  |           +--| (100)
+|            |  |          |  |           |  +--Ma02_g24350_OG-DELLA-1
+|            |  |          |  |        +--| (100)
+|            |  |          |  |        |  +--Ma08_g17700_OG-DELLA-1
+|            |  |          |  |     +--| (99)
+|            |  |          |  |     |  +--Os03g49990_GAI/SLR1__OG-DELLA-1
+|            |  |          |  |  +--| (95)
+|            |  |          |  |  |  +--PHODA_LOC103721390_OG-DELLA-1
+|            |  |          |  +--| (48)
+|            |  |          |     +--PHODA_LOC103701852_OG-DELLA-1
+|            |  |     +----| (100)
+|            |  |     |    |     +--AMBTR_LOC18425039_OG-DELLA-2
+|            |  |     |    |  +--| (86)
+|            |  |     |    |  |  |  +--Os01g45860_OG-DELLA-2
+|            |  |     |    |  |  +--| (100)
+|            |  |     |    |  |     +-----Os05g49930_OG-DELLA-2
+|            |  |     |    +--| (93)
+|            |  |     |       |        +--Cc06_g09110_OG-DELLA-2
+|            |  |     |       |     +--| (100)
+|            |  |     |       |     |  |  +--Tc09_g010580_OG-DELLA-2
+|            |  |     |       |     |  +--| (99)
+|            |  |     |       |     |     +--VITVI_LOC100249084_OG-DELLA-2
+|            |  |     |       |  +--| (98)
+|            |  |     |       |  |  +--Ma06_g36470_OG-DELLA-2
+|            |  |     |       +--| (56)
+|            |  |     |          |  +--PHODA_LOC103697278_OG-DELLA-2
+|            |  |     |          +--| (98)
+|            |  |     |             +--PHODA_LOC103721072_OG-DELLA-2
+|            |  |  +--| (63)
+|            |  |  |  |         +---AMBTR_LOC18436680_OG-SCLA
+|            |  |  |  |  +------| (100)
+|            |  |  |  |  |      |        +--Cc00_g08580_OG-SCLA
+|            |  |  |  |  |      |     +--| (100)
+|            |  |  |  |  |      |     |  +--Cc08_g06100_OG-SCLA
+|            |  |  |  |  |      |  +--| (100)
+|            |  |  |  |  |      |  |  |  +--Tc08_g016010_OG-SCLA
+|            |  |  |  |  |      |  |  +--| (100)
+|            |  |  |  |  |      |  |     +--VITVI_LOC100242818_OG-SCLA
+|            |  |  |  |  |      +--| (60)
+|            |  |  |  |  |         |        +---Ma10_g10710_OG-SCLA
+|            |  |  |  |  |         |     +--| (100)
+|            |  |  |  |  |         |     |  +--Ma06_g19260_OG-SCLA
+|            |  |  |  |  |         |  +--| (72)
+|            |  |  |  |  |         |  |  |  +--------Os04g35250_OG-SCLA
+|            |  |  |  |  |         |  |  +--| (64)
+|            |  |  |  |  |         |  |     +--PHODA_LOC103701394_OG-SCLA
+|            |  |  |  |  |         +--| (89)
+|            |  |  |  |  |            +--PHODA_LOC103703260_OG-SCLA
+|            |  |  |  +--| (93)
+|            |  |  |     |      +--AMBTR_LOC18445829_OG-SCL4/7
+|            |  |  |     +------| (100)
+|            |  |  |            |           +--AT3G50650_OG-SCL4/7
+|            |  |  |            |        +--| (100)
+|            |  |  |            |        |  +--AT5G66770_OG-SCL4/7
+|            |  |  |            |     +--| (99)
+|            |  |  |            |     |  |  +--Cc07_g09460_OG-SCL4/7
+|            |  |  |            |     |  +--| (99)
+|            |  |  |            |     |     |  +--Tc01_g003290_OG-SCL4/7
+|            |  |  |            |     |     +--| (81)
+|            |  |  |            |     |        +--VITVI_LOC100246179_OG-SCL4/7
+|            |  |  |            |  +--| (99)
+|            |  |  |            |  |  |     +--Ma03_g31740_OG-SCL4/7
+|            |  |  |            |  |  |  +--| (99)
+|            |  |  |            |  |  |  |  |  +--Ma04_g07320_OG-SCL4/7
+|            |  |  |            |  |  |  |  +--| (99)
+|            |  |  |            |  |  |  |     +--Ma07_g28380_OG-SCL4/7
+|            |  |  |            |  |  +--| (100)
+|            |  |  |            |  |     |  +--PHODA_LOC103704239_OG-SCL4/7
+|            |  |  |            |  |     +--| (100)
+|            |  |  |            |  |        +--PHODA_LOC103707594_OG-SCL4/7
+|            |  |  |            +--| (99)
+|            |  |  |               +---Os03g51330_OG-SCL4/7
+|            |  +--| (30)
+|            |     |                +--AMBTR_LOC18425528_OG-SCR-3
+|            |     |             +--| (100)
+|            |     |             |  +--------Os05g40710_OG-SCR-3
+|            |     |          +--| (100)
+|            |     |          |  |     +--Cc01_g18150_OG-SCR-3
+|            |     |          |  |  +--| (97)
+|            |     |          |  |  |  +--VITVI_LOC100263529_OG-SCR-3
+|            |     |          |  +--| (98)
+|            |     |          |     +--Tc01_g025440_OG-SCR-3
+|            |     |      +---| (100)
+|            |     |      |   +--PHODA_LOC103721747_OG-SCR-3
+|            |     |  +---| (100)
+|            |     |  |   |                 +--AMBTR_LOC18432479_OG-SCR-1
+|            |     |  |   |              +--| (58)
+|            |     |  |   |              |  |  +--Cc05_g00010_OG-SCR-1
+|            |     |  |   |              |  +--| (99)
+|            |     |  |   |              |     +--VITVI_LOC100265598_OG-SCR-1
+|            |     |  |   |           +--| (79)
+|            |     |  |   |           |  +--Tc00_g017070_OG-SCR-1
+|            |     |  |   |        +--| (94)
+|            |     |  |   |        |  +--AT3G54220_SCR__OG-SCR-1
+|            |     |  |   |     +--| (58)
+|            |     |  |   |     |  |           +--Ma11_g18500_OG-SCR-1
+|            |     |  |   |     |  |        +--| (100)
+|            |     |  |   |     |  |        |  +--Ma05_g23910_OG-SCR-1
+|            |     |  |   |     |  |     +--| (100)
+|            |     |  |   |     |  |     |  +--Ma08_g09130_OG-SCR-1
+|            |     |  |   |     |  |  +--| (81)
+|            |     |  |   |     |  |  |  |  +--Os11g03110_OG-SCR-1
+|            |     |  |   |     |  |  |  +--| (100)
+|            |     |  |   |     |  |  |     +--Os12g02870_OG-SCR-1
+|            |     |  |   |     |  +--| (85)
+|            |     |  |   |     |     +--PHODA_LOC103705904_OG-SCR-1
+|            |     |  |   |  +--| (85)
+|            |     |  |   |  |  +--PHODA_LOC103717883_OG-SCR-1
+|            |     |  |   +--| (98)
+|            |     |  |      |              +--AMBTR_LOC18443187_OG-SCR-2
+|            |     |  |      |           +--| (100)
+|            |     |  |      |           |  +--AMBTR_LOC18443708_OG-SCR-2
+|            |     |  |      |        +--| (81)
+|            |     |  |      |        |  |        +--AT5G41920_OG-SCR-2
+|            |     |  |      |        |  |     +--| (52)
+|            |     |  |      |        |  |     |  +--Tc01_g017050_OG-SCR-2
+|            |     |  |      |        |  |  +--| (52)
+|            |     |  |      |        |  |  |  +--VITVI_LOC100854772_OG-SCR-2
+|            |     |  |      |        |  +--| (52)
+|            |     |  |      |        |     +--Cc05_g00060_OG-SCR-2
+|            |     |  |      |     +--| (77)
+|            |     |  |      |     |  |  +--Ma04_g30070_OG-SCR-2
+|            |     |  |      |     |  +--| (45)
+|            |     |  |      |     |     +--Os07g38030_OG-SCR-2
+|            |     |  |      |  +--| (64)
+|            |     |  |      |  |  +--PHODA_LOC103714426_OG-SCR-2
+|            |     |  |      +--| (100)
+|            |     |  |         +--PHODA_LOC103704547_OG-SCR-2
+|            |     +--| (44)
+|            |        |         +--AMBTR_LOC18447736_OG-DLT
+|            |        +---------| (100)
+|            |                  |           +----AT1G63100_OG-DLT
+|            |                  |        +--| (66)
+|            |                  |        |  +--Tc03_g026770_OG-DLT
+|            |                  |     +--| (63)
+|            |                  |     |  +--VITVI_LOC100247949_OG-DLT
+|            |                  |  +--| (100)
+|            |                  |  |  +--Cc08_g14050_OG-DLT
+|            |                  +--| (99)
+|            |                     |        +--Ma01_g12080_OG-DLT
+|            |                     |     +--| (97)
+|            |                     |     |  |  +--Ma04_g26390_OG-DLT
+|            |                     |     |  +--| (94)
+|            |                     |     |     +--Ma07_g05950_OG-DLT
+|            |                     |  +--| (67)
+|            |                     |  |  +-----Os06g03710_OG-DLT
+|            |                     +--| (96)
+|            |                        |  +--PHODA_LOC103698941_OG-DLT
+|            |                        +--| (100)
+|            |                           +--PHODA_LOC103715078_OG-DLT
+|         +--| (100)
+|         |  |             +----AMBTR_LOC18433248_OG-SCL3
+|         |  |          +--| (53)
+|         |  |          |  |              +--AT1G50420_OG-SCL3
+|         |  |          |  |           +--| (76)
+|         |  |          |  |           |  +--VITVI_LOC100253019_OG-SCL3
+|         |  |          |  |        +--| (73)
+|         |  |          |  |        |  +--Cc01_g05900_OG-SCL3
+|         |  |          |  |     +--| (99)
+|         |  |          |  |     |  +--Tc09_g023730_OG-SCL3
+|         |  |          |  |  +--| (100)
+|         |  |          |  |  |  |     +-----Cc02_g29570_OG-SCL3
+|         |  |          |  |  |  |  +--| (100)
+|         |  |          |  |  |  |  |  +--VITVI_LOC100258442_OG-SCL3
+|         |  |          |  |  |  +--| (100)
+|         |  |          |  |  |     +--Tc10_g000490_OG-SCL3
+|         |  |          |  +--| (53)
+|         |  |          |     |           +--Ma11_g05610_OG-SCL3
+|         |  |          |     |        +--| (100)
+|         |  |          |     |        |  +--Ma08_g09470_OG-SCL3
+|         |  |          |     |     +--| (100)
+|         |  |          |     |     |  +--Ma11_g18690_OG-SCL3
+|         |  |          |     |  +--| (99)
+|         |  |          |     |  |  +------PHODA_LOC103705597_OG-SCL3
+|         |  |          |     +--| (60)
+|         |  |          |        |        +--Os01g71970_OG-SCL3
+|         |  |          |        |     +--| (100)
+|         |  |          |        |     |  |     +-------Os05g31380_OG-SCL3
+|         |  |          |        |     |  +-----| (100)
+|         |  |          |        |     |        +----------Os05g31420_OG-SCL3
+|         |  |          |        |  +--| (96)
+|         |  |          |        |  |  |        +--Os11g04570_C-terminal__OG-SCL3
+|         |  |          |        |  |  |   +----| (100)
+|         |  |          |        |  |  |   |    +--Os12g04370_C-terminal__OG-SCL3
+|         |  |          |        |  |  +---| (100)
+|         |  |          |        |  |      |              +--Os11g04570_N-terminal__OG-SCL3
+|         |  |          |        |  |      |    +---------| (100)
+|         |  |          |        |  |      |    |         +--Os12g04370_N-terminal__OG-SCL3
+|         |  |          |        |  |      +----| (100)
+|         |  |          |        |  |           |        +--Os11g04590_OG-SCL3
+|         |  |          |        |  |           +--------| (100)
+|         |  |          |        |  |                    +--Os12g04380_OG-SCL3
+|         |  |          |        +--| (60)
+|         |  |          |           |  +--PHODA_LOC103696714_OG-SCL3
+|         |  |          |           +--| (99)
+|         |  |          |              +--PHODA_LOC103705075_OG-SCL3
+|         |  |  +-------| (100)
+|         |  |  |       |           +---Tc00_g011740_OG-SCL3
+|         |  |  |       +-----------| (100)
+|         |  |  |                   +----VITVI_LOC100263490_OG-SCL3
+|         |  +--| (84)
+|         |     |  +--AMBTR_LOC18434456_OG-RAM1
+|         |     +--| (99)
+|         |        |           +--Cc07_g01010_OG-RAM1
+|         |        |        +--| (98)
+|         |        |        |  +--VITVI_LOC100263422_OG-RAM1
+|         |        |     +--| (100)
+|         |        |     |  +--Tc04_g004010_OG-RAM1
+|         |        |  +--| (98)
+|         |        |  |  +--Ma06_g22250_OG-RAM1
+|         |        +--| (99)
+|         |           |  +--Os11g31100_OG-RAM1
+|         |           +--| (62)
+|         |              +--PHODA_LOC103708129_OG-RAM1
+|     +---| (100)
+|     |   |  +----AMBTR_LOC18441847_OG-RAD1-1
+|     |   +--| (100)
+|     |      |              +--Cc04_complement_9518739..9520325__OG-RAD1-1
+|     |      |           +--| (94)
+|     |      |           |  +--Tc03_g014290_OG-RAD1-1
+|     |      |        +--| (66)
+|     |      |        |  +--Tc02_g026050_OG-RAD1-1
+|     |      |     +--| (64)
+|     |      |     |  +--VITVI_LOC100263271_OG-RAD1-1
+|     |      |  +--| (62)
+|     |      |  |  |  +--Ma08_g01100_OG-RAD1-1
+|     |      |  |  +--| (100)
+|     |      |  |     |  +----Os01g67650_OG-RAD1-1
+|     |      |  |     +--| (100)
+|     |      |  |        +--PHODA_LOC103714497_OG-RAD1-1
+|     |      +--| (100)
+|     |         |  +---Cc11_g16400_OG-RAD1-1
+|     |         +--| (66)
+|     |            +--VITVI_LOC100256348_OG-RAD1-1
+|  +--| (99)
+|  |  +--VITVI_LOC100262121_OG-RAD1-2
++--| (94)
+|  +--Tc00_g064930_OG-RAD1-2
+|
++--PHODA_LOC103711460_OG-RAD1-2
+
+
+Consensus tree in newick format: 
+
+(AMBTR_LOC18421496_OG-RAD1-2:0.1520871411,(((((((((((((AMBTR_LOC18421842_OG-SCL32-1:0.3344473553,((AT3G49950_OG-SCL32-1:0.1675253781,((Cc07_g06890_OG-SCL32-1:0.0630594175,VITVI_LOC100252691_OG-SCL32-1:0.0521334956)100:0.0158526682,Tc01_g006290_OG-SCL32-1:0.0220083508)99:0.0270652845)95:0.0209290926,(((Ma10_g11650_OG-SCL32-1:0.0336670474,Ma06_g18350_OG-SCL32-1:0.0254834302)92:0.0146031405,Ma06_g09430_OG-SCL32-1:0.0762816099)100:0.0465460760,((Os07g40020_OG-SCL32-1:0.0976153019,PHODA_LOC103695866_OG-SCL32-1:0.0603596926)58:0.0272969489,PHODA_LOC103705332_OG-SCL32-1:0.0668231440)92:0.0364678961)99:0.0623171239)94:0.0920210139)99:0.0968848284,(AMBTR_LOC18440973_OG-SCL32-2:0.1300582290,(((Cc05_g05360_OG-SCL32-2:0.0000028616,Cc07_g10300_OG-SCL32-2:0.0000028616)100:0.0577591567,(Tc02_g014350_OG-SCL32-2:0.0191901718,VITVI_LOC100248290_OG-SCL32-2:0.0876312514)100:0.0162657664)100:0.0491945629,(Ma06_g25650_OG-SCL32-2:0.0881914700,(Os05g42130_OG-SCL32-2:0.3203612795,PHODA_LOC103723876_OG-SCL32-2:0.0338424462)100:0.0111104538)100:0.0617854020)100:0.0535931440)99:0.0671029854)99:0.3252701771,(AMBTR_LOC18439455_OG-NSP1:0.2703631708,(((AT3G13840_OG-NSP1:0.2493284266,(Tc00_g013310_OG-NSP1:0.0678106132,VITVI_LOC100261706_OG-NSP1:0.0636495893)96:0.0508286090)94:0.0129979053,Cc04_g01330_OG-NSP1:0.0982199958)96:0.1274138854,(Ma10_g17600_OG-NSP1:0.1335492136,(Os03g29480_OG-NSP1:0.2509848178,(PHODA_LOC103712559_OG-NSP1:0.0249970684,PHODA_LOC103716290_OG-NSP1:0.0704991216)100:0.0214197471)99:0.0274492448)100:0.0928268790)100:0.2711189883)100:0.6632382559)94:0.1329534520,(((AMBTR_LOC18430893_OG-SHR-1:0.2934536127,(Ma01_g15900_OG-SHR-1:0.0697160741,((Ma04_g17020_OG-SHR-1:0.0756876493,Ma08_g31390_OG-SHR-1:0.0357023747)49:0.0090809643,((Os03g31880_OG-SHR-1:0.0462815173,Os07g39820_OG-SHR-1:0.0150227304)100:0.0586562149,(PHODA_LOC103705312_OG-SHR-1:0.0068413727,PHODA_LOC103716950_OG-SHR-1:0.0233430700)51:0.0187464213)49:0.0238799564)89:0.0134439654)99:0.1085485623)52:0.0371003344,(AT4G37650_SHR__OG-SHR-1:0.1342382272,(Cc07_g07090_OG-SHR-1:0.0156130947,(Tc01_g006550_OG-SHR-1:0.0452708782,VITVI_LOC100263197_OG-SHR-1:0.0147776427)100:0.0064510888)100:0.0432708220)100:0.0376328436)95:0.0771798943,(AMBTR_LOC18448723_OG-SHR-2:0.3400367964,((((Cc03_g12280_OG-SHR-2:0.0500664478,Tc04_g019740_OG-SHR-2:0.0268632029)95:0.0092768303,VITVI_LOC100854487_OG-SHR-2:0.0184957714)100:0.0251838746,((Ma10_g16450_OG-SHR-2:0.1980817505,Ma09_g20690_OG-SHR-2:0.0804085007)87:0.0213267294,Ma09_g02320_OG-SHR-2:0.0494642537)85:0.0259158091)87:0.0244324905,(PHODA_LOC103708579_OG-SHR-2:0.0265541571,PHODA_LOC103715985_OG-SHR-2:0.0793932553)97:0.0253695377)99:0.0747109457)72:0.0445556550)95:0.1729219412)100:0.3746491356,((AMBTR_LOC18427652_OG-PAT-1:0.0561893912,(((AMBTR_LOC18440964_OG-PAT-2:0.0662708800,((Cc05_g13080_OG-PAT-2:0.0902041454,(Tc07_g005270_OG-PAT-2:0.0782149251,VITVI_LOC100267541_OG-PAT-2:0.0524623215)100:0.0125058148)100:0.0619822207,((((((Ma06_g25670_OG-PAT-2:0.0760167882,Ma09_g25150_OG-PAT-2:0.0569419583)71:0.0224971857,Ma09_g11650_OG-PAT-2:0.0514196125)72:0.0163061391,Ma08_g03530_OG-PAT-2:0.0256331145)72:0.0397234016,PHODA_LOC103696316_OG-PAT-2:0.0063478443)70:0.0110608468,PHODA_LOC103712632_OG-PAT-2:0.0124909689)71:0.0362337101,Os07g36170_CIGR1__OG-PAT-2:0.0904348357)100:0.0541836143)100:0.0358609356)100:0.1544144083,((((((AT2G04890_OG-PAT-1:0.1369163448,(AT5G48150_PAT1__OG-PAT-1:0.1326775475,Tc01_g018470_OG-PAT-1:0.0249348876)95:0.0046661812)96:0.0110956475,VITVI_LOC100261403_OG-PAT-1:0.0259565794)100:0.0277385184,Cc00_g06820_OG-PAT-1:0.0420968563)100:0.0279540959,(((AT4G17230_OG-PAT-1:0.2823573967,Tc06_g020560_OG-PAT-1:0.1273289610)100:0.0825302263,VITVI_LOC100245041_OG-PAT-1:0.0673653884)100:0.0274392102,Cc09_g00640_OG-PAT-1:0.1439199216)100:0.1379851811)64:0.0158862933,(((Ma04_g07000_OG-PAT-1:0.0615146308,Ma04_g11040_OG-PAT-1:0.0310725760)100:0.0134191979,Ma01_g22010_OG-PAT-1:0.0388850455)79:0.0072961970,((Os07g39470_CIGR2__OG-PAT-1:0.1788027671,PHODA_LOC103700863_OG-PAT-1:0.0889850118)97:0.0399264194,PHODA_LOC103714936_OG-PAT-1:0.0381521524)71:0.0000028616)100:0.0504035465)62:0.0025840174,(Os03g09280_OG-PAT-1:0.1130790314,Os10g22430_OG-PAT-1:0.0191952417)100:0.1020730049)90:0.0346336631)89:0.0310437117,((AT1G50600_OG-PAT-1:0.1302380530,Tc07_g002000_OG-PAT-1:0.0837029266)86:0.0256522503,VITVI_LOC100250258_OG-PAT-1:0.1029406511)100:0.0229089415)99:0.0612636751)100:0.0738521535,(((AMBTR_LOC18432892_OG-PAT-3:0.1924811784,(((AT1G21450_OG-PAT-3:0.1712979567,Tc08_g012470_OG-PAT-3:0.0748694746)100:0.0484501170,(Cc10_g13150_OG-PAT-3:0.1862116017,VITVI_LOC100253954_OG-PAT-3:0.1350680469)100:0.0349429157)100:0.0561235679,VITVI_LOC100854518_OG-PAT-3:0.0749719124)99:0.0304490062)99:0.0155745248,((((Ma10_g17350_OG-PAT-3:0.0200541158,Ma06_g13300_OG-PAT-3:0.1095307524)90:0.0167163663,Ma03_g02280_OG-PAT-3:0.0549282817)100:0.0631255485,Os01g65900_OG-PAT-3:0.2185287600)95:0.0185406327,PHODA_LOC103719135_OG-PAT-3:0.0949397714)96:0.0402945599)95:0.0506273490,(((AT5G52510_OG-PAT-4:0.2396918047,Tc03_g020070_OG-PAT-4:0.1631226625)100:0.0444261527,(Cc02_g02540_OG-PAT-4:0.1978266518,VITVI_LOC100261057_OG-PAT-4:0.1630278320)100:0.0644428513)100:0.1445741476,((Ma11_g02690_OG-PAT-4:0.1820366512,((Ma04_g23420_OG-PAT-4:0.1326797397,(Ma04_g31520_OG-PAT-4:0.1172116403,Ma09_g19630_OG-PAT-4:0.1169845142)100:0.0765423613)99:0.0489002427,((Ma04_g32970_OG-PAT-4:0.0597560943,Ma05_g12570_OG-PAT-4:0.1264938756)100:0.0308525597,Ma05_g16130_OG-PAT-4:0.0670593554)100:0.0193550156)97:0.0437466902)97:0.0388360654,((Os02g45760_OG-PAT-4:0.2010883516,Os04g49110_OG-PAT-4:0.1550682725)100:0.2639942000,(PHODA_LOC103702695_OG-PAT-4:0.0592672711,PHODA_LOC103719657_OG-PAT-4:0.0532241113)100:0.0429309982)89:0.0341605718)100:0.1950685468)100:0.4245871205)100:0.1481575788)100:0.1833066300)99:0.1632637720,((((AMBTR_LOC18447384_OG-LS:0.3436891199,(((((Ma01_g00100_OG-LS:0.0833541003,Ma07_g16700_OG-LS:0.0593820538)100:0.1029844113,(Os02g10360_OG-LS:0.1122675595,Os06g40780_MOC1__OG-LS:0.0673307912)100:0.3113950334)70:0.0383104579,(Ma01_g12700_OG-LS:0.0469674670,Ma03_g11670_OG-LS:0.0387547658)62:0.0000021856)91:0.0216066874,(PHODA_LOC103702435_OG-LS:0.0200685603,PHODA_LOC103713574_OG-LS:0.0196396152)99:0.0205969746)92:0.0289414035,(PHODA_LOC103718946_OG-LS:0.0701095497,PHODA_LOC103722391_OG-LS:0.0399690134)99:0.0200446303)99:0.0568883520)84:0.0657299787,(Cc05_g15850_OG-LS:0.0943357413,VITVI_LOC100261722_OG-LS:0.0338904696)87:0.0142768317)88:0.0345327278,AT1G55580_LAS__OG-LS:0.2618231153)84:0.0188077297,Tc00_g007680_OG-LS:0.0158951154)100:0.3035927879)51:0.0286227346,(((((AMBTR_LOC18433702_OG-NSP2-Amb:0.1504972292,AMBTR_LOC18433705_OG-NSP2-Amb:0.0700208978)100:0.4002885580,(AMBTR_LOC18437110_OG-NSP2-3:0.3437725278,((Cc06_g00940_OG-NSP2-3:0.2539187436,(((Cc06_g00950_OG-NSP2-3:0.2768312982,(VITVI_LOC100854695_OG-NSP2-3:0.0220918650,VITVI_LOC104877372_OG-NSP2-3:0.0082819789)100:0.1969579360)91:0.0443929821,Tc09_g034350_OG-NSP2-3:0.3509045481)69:0.0138803173,VITVI_LOC104880018_OG-NSP2-3:0.1269474047)75:0.0349659536)72:0.0548613064,Tc05_g001850_OG-NSP2-3:0.1763933981)78:0.2675803284)100:0.4664435320)98:0.2769297554,(AMBTR_LOC18444325_OG-NSP2-2:0.2871391555,((Cc07_g17440_OG-NSP2-2:0.2338830913,VITVI_LOC100248787_OG-NSP2-2:0.1181571776)98:0.0470836403,((Os11g06180_OG-NSP2-2:0.1942174043,Os12g06540_OG-NSP2-2:0.3105771893)100:0.1706793008,PHODA_LOC103701373_OG-NSP2-2:0.1251869778)97:0.0607128589)99:0.0321769352)100:0.0930183115)81:0.0419439725,((((((AMBTR_LOC18445615_OG-HAM-II:0.2814357803,((((((Ma11_g04080_OG-HAM-II:0.0478730710,Ma08_g10950_OG-HAM-II:0.0244973571)80:0.0113937668,Ma05_g23270_OG-HAM-II:0.0625454756)78:0.0161322248,Ma11_g19440_OG-HAM-II:0.0647182828)99:0.0720311919,(PHODA_LOC103705134_OG-HAM-II:0.1217220710,PHODA_LOC103712147_OG-HAM-II:0.0372943189)100:0.1620898437)84:0.0601490072,((((Os02g44360_OG-HAM-II:0.0071084399,(Os02g44370_OG-HAM-II:0.0452435552,Os04g46860_OG-HAM-II:0.0818578141)67:0.0129720134)100:0.1182662491,Os06g01620_OG-HAM-II:0.4221940672)100:0.0959343723,Os10g40390_OG-HAM-II:0.2818200232)98:0.1427126051,(PHODA_LOC103710711_OG-HAM-II:0.0505349561,PHODA_LOC103712252_OG-HAM-II:0.0680592199)97:0.0309007737)73:0.0464726241)100:0.0158890170,((Ma04_g25650_OG-HAM-II:0.0359635237,Ma07_g06770_OG-HAM-II:0.0710657124)100:0.0249581641,Ma06_g38750_OG-HAM-II:0.0280716312)100:0.0557817389)100:0.1422049953)91:0.0565999230,Cc08_g12670_OG-HAM-II:0.2075003806)89:0.0631959438,(Cc02_g24390_OG-HAM-II:0.0966048822,(Tc03_g025170_OG-HAM-II:0.0867502816,VITVI_LOC100252271_OG-HAM-II:0.1178208415)99:0.0369055748)92:0.0261189972)87:0.0385712523,VITVI_LOC100267664_OG-HAM-II:0.0748404333)85:0.0415018365,(((AT2G45160_OG-HAM-II:0.0441704152,AT3G60630_OG-HAM-II:0.1799891920)100:0.2681086554,AT4G00150_OG-HAM-II:0.1259453417)88:0.0827388242,Tc01_g038130_OG-HAM-II:0.0562646408)85:0.0580970549)96:0.1811283955,(AMBTR_LOC18445865_OG-HAM-I:0.2584044265,((((AT4G36710_OG-HAM-I:0.2053952962,Tc01_g003560_OG-HAM-I:0.0991190399)99:0.0775193190,VITVI_LOC100251313_OG-HAM-I:0.0733210406)98:0.0724970268,Cc07_g09180_OG-HAM-I:0.1856600212)100:0.1636072894,((Ma03_g31190_OG-HAM-I:0.0664133497,(Ma04_g03560_OG-HAM-I:0.1176250621,Ma04_g07170_OG-HAM-I:0.1611861243)100:0.0148784400)100:0.1302507128,(PHODA_LOC103697926_OG-HAM-I:0.1062734137,PHODA_LOC103711304_OG-HAM-I:0.0634743544)100:0.0596821371)100:0.2505847745)100:0.1586701883)100:0.0713867760)100:0.5438476766)89:0.0479720572,(AMBTR_LOC18995752_OG-NSP2-1:0.1462698375,(((AT4G08250_OG-NSP2-1:0.2536474933,Tc08_g010330_OG-NSP2-1:0.0067009453)93:0.0157684488,(((Ma08_g16560_OG-NSP2-1:0.0871228536,Os03g15680_OG-NSP2-1:0.1055247937)100:0.0091876002,(PHODA_LOC103701821_OG-NSP2-1:0.0236058266,PHODA_LOC103720306_OG-NSP2-1:0.0567838207)100:0.0087486557)100:0.0952422757,VITVI_LOC100250491_OG-NSP2-1:0.0293778871)100:0.0169642001)90:0.0197900556,CC10_complement_16164152..16165708__OG-NSP2-1:0.0577171241)100:0.0816455307)100:0.1513005365)98:0.1908417344)60:0.0361755170,((((((((((((AMBTR_LOC18436160_OG-LISCL:0.1670668066,((AT1G07520_OG-LISCL:0.2000180466,AT2G29065_OG-LISCL:0.1386664759)100:0.2297976432,(PHODA_LOC103697097_OG-LISCL:0.0228886845,PHODA_LOC103704163_OG-LISCL:0.0590205624)95:0.0336144640)97:0.0132102980)82:0.0195337264,((Os01g62460_OG-LISCL:0.1215258093,Os04g50060_OG-LISCL:0.1764171806)63:0.0155952781,(((((Os11g04400_OG-LISCL:0.0086296234,Os12g04200_OG-LISCL:0.0000021954)100:0.2492328873,(Os11g47910_OG-LISCL:0.0289386942,Os11g47920_OG-LISCL:0.0402270988)100:0.2943937685)100:0.1002615325,(Os11g47870_OG-LISCL:0.0562587898,Os11g47890_OG-LISCL:0.0962410478)100:0.0740476003)99:0.0387004921,Os11g47900_OG-LISCL:0.2063855438)99:0.0410612968,Os12g38490_OG-LISCL:0.0624030969)100:0.1383723439)84:0.0266330174)73:0.0174057467,(Ma05_g08020_OG-LISCL:0.1611376958,(Ma06_g36050_OG-LISCL:0.1191923857,(Ma08_g02350_OG-LISCL:0.0151120709,Ma00_g04570_OG-LISCL:0.0878347887)100:0.0253591562)100:0.0330164504)98:0.0242204044)72:0.0187931191,(((unannoted_Os05g01970_rc__OG-LISCL:0.2174270706,unannoted2_Os05g01970_rc__OG-LISCL:0.1438052564)99:0.1816561326,PHODA_LOC103714321_OG-LISCL:0.0341722996)92:0.0069214613,PHODA_LOC103703511_OG-LISCL:0.0298859316)91:0.0258019116)96:0.0149982555,((Ma10_g02270_OG-LISCL:0.0516818808,Ma07_g15010_OG-LISCL:0.0242444295)79:0.0070383819,Ma10_g22580_OG-LISCL:0.0238218184)99:0.0226219359)84:0.0163842521,Os03g48450_OG-LISCL:0.0935605221)98:0.0556244618,((AT2G37650_OG-LISCL:0.1894033937,Tc05_g004430_OG-LISCL:0.0811948162)100:0.0715433960,(Cc06_g22670_OG-LISCL:0.1185467815,VITVI_LOC100252795_OG-LISCL:0.0925360847)99:0.0173131810)100:0.0366769681)98:0.0257231468,(Cc02_g07650_OG-LISCL:0.1256326049,(Tc10_g002720_OG-LISCL:0.0688833909,((VITVI_LOC100241120_OG-LISCL:0.0640381418,((VITVI_LOC100252951_OG-LISCL:0.1801728288,VITVI_LOC100263396_OG-LISCL:0.0771063540)100:0.0937073976,VITVI_LOC100264982_OG-LISCL:0.0660029166)98:0.0172404149)98:0.0216035267,VITVI_LOC100242700_OG-LISCL:0.0934185003)100:0.0788325423)85:0.0307771777)88:0.0349770432)96:0.0629493962,((((((Cc01_g04280-1_OG-LISCL:0.1690149087,Cc01_g04280-2_OG-LISCL:0.0618546194)100:0.1054812704,Cc01_g04290_OG-LISCL:0.1065737799)100:0.2398401552,Cc01_g13060_OG-LISCL:0.1117951909)62:0.0649458403,Tc09_g031500_OG-LISCL:0.1162415782)62:0.0476171250,(VITVI_LOC100251782_OG-LISCL:0.0616123257,VITVI_LOC100262198_OG-LISCL:0.0796797643)97:0.0624027619)96:0.0741625231,(Tc09_g031480_OG-LISCL:0.2507191876,Tc09_g031490_OG-LISCL:0.3022370380)70:0.0258804627)36:0.0123548645)76:0.0334051935,((((AT1G07530_OG-LISCL:0.0772966597,AT2G29060_OG-LISCL:0.1151546885)100:0.1631943486,Tc09_g031510_OG-LISCL:0.1457852322)97:0.0876829038,(Tc09_g031470_OG-LISCL:0.1230491369,(VITVI_LOC100245086_OG-LISCL:0.2461036684,(VITVI_LOC100257123_OG-LISCL:0.1131369820,VITVI_LOC100267399_OG-LISCL:0.1082241988)98:0.0224388753)99:0.1193599969)47:0.0000020660)55:0.0141294133,(((Cc01_g04300_OG-LISCL:0.1436274157,Cc01_g06650_OG-LISCL:0.0786597176)100:0.0440008943,(Cc01_g04310_OG-LISCL:0.0805800228,Cc01_g06640_OG-LISCL:0.0663376471)100:0.0860186958)100:0.0817281036,Cc01_g13070_OG-LISCL:0.1492523446)99:0.0506072961)52:0.0131641868)95:0.1803848317,(AT3G46600_OG-LISCL:0.1236918891,AT5G59450_OG-LISCL:0.1166776227)100:0.1565989993)100:0.5357390997,(((((((AMBTR_LOC18438696_OG-SCLB:0.0805693747,AMBTR_LOC18438702_OG-SCLB:0.0750390344)99:0.0259825694,AMBTR_LOC18438701_OG-SCLB:0.0460819269)99:0.0214217777,AMBTR_LOC18438698_OG-SCLB:0.0333075320)100:0.2644450956,(((PHODA_LOC103720661_OG-SCLB:0.0139987387,PHODA_LOC103724039_OG-SCLB:0.0069373343)100:0.0391815046,(PHODA_LOC103724040_OG-SCLB:0.0476460812,PHODA_LOC103724041_OG-SCLB:0.0598437330)96:0.0212009794)98:0.0247223228,PHODA_LOC103724038_OG-SCLB:0.0000021954)100:0.2892230688)97:0.0519231146,Cc01_g07010_OG-SCLB:0.2434915401)69:0.0141717064,((((Cc03_g00940_OG-SCLB:0.0284384392,Cc08_g04760_OG-SCLB:0.0784660331)100:0.1222036960,Cc03_g00950_OG-SCLB:0.0903263326)100:0.1742611444,Tc04_g029390_OG-SCLB:0.1366384238)91:0.0384596740,((Tc01_g031760_OG-SCLB:0.1637857636,VITVI_LOC100250283_OG-SCLB:0.1382262144)97:0.0582514358,Tc04_g029380_OG-SCLB:0.3267661444)53:0.0000029258)71:0.0138369928)98:0.1624696648,Cc03__712804..714285__OG-SCLB:0.4132649847)100:0.2457133560)75:0.1151296142)13:0.0000026446,((((((((AMBTR_LOC18422344_OG-DELLA-1:0.0367622189,((((AT1G14920_GAI__OG-DELLA-1:0.0219825088,AT2G01570_RGA__OG-DELLA-1:0.0145541896)100:0.0215001228,VITVI_LOC100232937_OG-DELLA-1:0.0078002585)99:0.0071914613,Tc02_g028520_OG-DELLA-1:0.0077456133)94:0.0000020001,Cc11_g08290_OG-DELLA-1:0.0432640550)82:0.0147617975)97:0.0211500421,(((AT1G66350_RGL1__OG-DELLA-1:0.0925500869,(AT3G03450_RGL2__OG-DELLA-1:0.0415560602,AT5G17490_RGL3__OG-DELLA-1:0.0450551739)98:0.0405251338)100:0.0387635765,Tc00_g085970_OG-DELLA-1:0.0375496591)92:0.0000022819,VITVI_LOC100253268_OG-DELLA-1:0.0142647146)99:0.0070398628)68:0.0069238771,Cc07_g13590_OG-DELLA-1:0.0362150649)98:0.0299807353,Ma01_g14650_OG-DELLA-1:0.0375928200)57:0.0074394790,(((((Ma10_g19630_OG-DELLA-1:0.0215994536,Ma02_g24350_OG-DELLA-1:0.0286276287)100:0.0081238208,Ma08_g17700_OG-DELLA-1:0.0072209629)100:0.0145185274,Os03g49990_GAI/SLR1__OG-DELLA-1:0.0600819729)99:0.0144284310,PHODA_LOC103721390_OG-DELLA-1:0.0071560822)95:0.0142784393,PHODA_LOC103701852_OG-DELLA-1:0.0148297197)48:0.0068777394)68:0.0389612149,((AMBTR_LOC18425039_OG-DELLA-2:0.1111213125,(Os01g45860_OG-DELLA-2:0.0729075213,Os05g49930_OG-DELLA-2:0.2624471262)100:0.1217806892)86:0.0469450527,(((Cc06_g09110_OG-DELLA-2:0.0615882016,(Tc09_g010580_OG-DELLA-2:0.0689745270,VITVI_LOC100249084_OG-DELLA-2:0.0282928059)99:0.0104951038)100:0.0320029243,Ma06_g36470_OG-DELLA-2:0.0535345058)98:0.0164460656,(PHODA_LOC103697278_OG-DELLA-2:0.0262944688,PHODA_LOC103721072_OG-DELLA-2:0.0304088661)98:0.0189685309)56:0.0000029529)93:0.1306836250)100:0.2238344725,((AMBTR_LOC18436680_OG-SCLA:0.1956306160,(((Cc00_g08580_OG-SCLA:0.0000028616,Cc08_g06100_OG-SCLA:0.0000028616)100:0.0736630926,(Tc08_g016010_OG-SCLA:0.0479901357,VITVI_LOC100242818_OG-SCLA:0.0634556394)100:0.0555312952)100:0.0514609221,(((Ma10_g10710_OG-SCLA:0.1674280700,Ma06_g19260_OG-SCLA:0.0723633331)100:0.1469615091,(Os04g35250_OG-SCLA:0.3895871318,PHODA_LOC103701394_OG-SCLA:0.0646574427)64:0.0016045151)72:0.0427891901,PHODA_LOC103703260_OG-SCLA:0.0924725628)89:0.0799607643)60:0.0233199824)100:0.3114638871,(AMBTR_LOC18445829_OG-SCL4/7:0.1367083114,((((AT3G50650_OG-SCL4/7:0.1588923940,AT5G66770_OG-SCL4/7:0.0595843528)100:0.0906340367,(Cc07_g09460_OG-SCL4/7:0.1349415277,(Tc01_g003290_OG-SCL4/7:0.0415009920,VITVI_LOC100246179_OG-SCL4/7:0.0413061382)81:0.0000021337)99:0.0452318120)99:0.0655598510,((Ma03_g31740_OG-SCL4/7:0.0208832911,(Ma04_g07320_OG-SCL4/7:0.1418479189,Ma07_g28380_OG-SCL4/7:0.0376079945)99:0.0298796389)99:0.0476883618,(PHODA_LOC103704239_OG-SCL4/7:0.0984016578,PHODA_LOC103707594_OG-SCL4/7:0.0358925518)100:0.0421770822)100:0.0334919659)99:0.0584696568,Os03g51330_OG-SCL4/7:0.1745775403)99:0.0798111214)100:0.3227084623)93:0.0889812412)63:0.0103684544,(((((AMBTR_LOC18425528_OG-SCR-3:0.1112984451,Os05g40710_OG-SCR-3:0.3854628245)100:0.1614721794,((Cc01_g18150_OG-SCR-3:0.0200812704,VITVI_LOC100263529_OG-SCR-3:0.0549061320)97:0.0090680629,Tc01_g025440_OG-SCR-3:0.0243748951)98:0.0233015948)100:0.0585497416,PHODA_LOC103721747_OG-SCR-3:0.0064665265)100:0.1745017501,((((((AMBTR_LOC18432479_OG-SCR-1:0.1038718386,(Cc05_g00010_OG-SCR-1:0.0530930740,VITVI_LOC100265598_OG-SCR-1:0.0074321138)99:0.0086217818)58:0.0000028616,Tc00_g017070_OG-SCR-1:0.0283974864)79:0.0072261570,AT3G54220_SCR__OG-SCR-1:0.0164172145)94:0.0289623837,((((Ma11_g18500_OG-SCR-1:0.0000028616,Ma05_g23910_OG-SCR-1:0.0000028616)100:0.0072658439,Ma08_g09130_OG-SCR-1:0.0298314733)100:0.0075627746,(Os11g03110_OG-SCR-1:0.0036782730,Os12g02870_OG-SCR-1:0.0037366468)100:0.0528801701)81:0.0000028616,PHODA_LOC103705904_OG-SCR-1:0.0145077213)85:0.0148580834)58:0.0000028616,PHODA_LOC103717883_OG-SCR-1:0.0000028616)85:0.0428655504,(((((AMBTR_LOC18443187_OG-SCR-2:0.0000028606,AMBTR_LOC18443708_OG-SCR-2:0.1320070316)100:0.1264459248,(((AT5G41920_OG-SCR-2:0.1337433664,Tc01_g017050_OG-SCR-2:0.0257186776)52:0.0111384415,VITVI_LOC100854772_OG-SCR-2:0.0189278535)52:0.0168965594,Cc05_g00060_OG-SCR-2:0.0331802051)52:0.0274548141)81:0.0097949512,(Ma04_g30070_OG-SCR-2:0.0273698037,Os07g38030_OG-SCR-2:0.0321736611)45:0.0186453441)77:0.0282088478,PHODA_LOC103714426_OG-SCR-2:0.0152226263)64:0.0000028742,PHODA_LOC103704547_OG-SCR-2:0.0481802405)100:0.1088512932)98:0.1027227233)100:0.1765228157,(AMBTR_LOC18447736_OG-DLT:0.1054246612,((((AT1G63100_OG-DLT:0.2380809718,Tc03_g026770_OG-DLT:0.0775937768)66:0.0275608788,VITVI_LOC100247949_OG-DLT:0.0290316798)63:0.0561514454,Cc08_g14050_OG-DLT:0.0866452426)100:0.1145271832,(((Ma01_g12080_OG-DLT:0.1097780750,(Ma04_g26390_OG-DLT:0.1037491592,Ma07_g05950_OG-DLT:0.0146415219)94:0.0194208890)97:0.0594604559,Os06g03710_OG-DLT:0.2664175069)67:0.0265328842,(PHODA_LOC103698941_OG-DLT:0.0495915960,PHODA_LOC103715078_OG-DLT:0.0770663189)100:0.0347008825)96:0.0808787329)99:0.0673377755)100:0.4149365733)44:0.0352420215)30:0.0187008681)27:0.0170249413,(((AMBTR_LOC18433248_OG-SCL3:0.2318216175,(((((AT1G50420_OG-SCL3:0.1357766108,VITVI_LOC100253019_OG-SCL3:0.0567449528)76:0.0214758731,Cc01_g05900_OG-SCL3:0.0922373008)73:0.0079003077,Tc09_g023730_OG-SCL3:0.0546478938)99:0.0527760063,((Cc02_g29570_OG-SCL3:0.2535502215,VITVI_LOC100258442_OG-SCL3:0.0422285648)100:0.0057363899,Tc10_g000490_OG-SCL3:0.0645116301)100:0.0797456690)100:0.0740060898,((((Ma11_g05610_OG-SCL3:0.0529660269,Ma08_g09470_OG-SCL3:0.0491831998)100:0.0169267932,Ma11_g18690_OG-SCL3:0.1359764442)100:0.0398577342,PHODA_LOC103705597_OG-SCL3:0.3045636346)99:0.0569816854,(((Os01g71970_OG-SCL3:0.0990509933,(Os05g31380_OG-SCL3:0.3256716024,Os05g31420_OG-SCL3:0.4569732289)100:0.2539554988)100:0.1393974591,((Os11g04570_C-terminal__OG-SCL3:0.0072333420,Os12g04370_C-terminal__OG-SCL3:0.0000028616)100:0.2063283334,((Os11g04570_N-terminal__OG-SCL3:0.0295268004,Os12g04370_N-terminal__OG-SCL3:0.0215029454)100:0.4091221073,(Os11g04590_OG-SCL3:0.0531133047,Os12g04380_OG-SCL3:0.0000021598)100:0.4065597763)100:0.2221528999)100:0.1670259996)96:0.1095990598,(PHODA_LOC103696714_OG-SCL3:0.0877050096,PHODA_LOC103705075_OG-SCL3:0.0563811289)99:0.0397491960)60:0.0737910172)60:0.0814012945)53:0.0783755715)53:0.1151383313,(Tc00_g011740_OG-SCL3:0.1860114119,VITVI_LOC100263490_OG-SCL3:0.2398013544)100:0.5177744952)100:0.3353584352,(AMBTR_LOC18434456_OG-RAM1:0.0538293869,((((Cc07_g01010_OG-RAM1:0.0216025443,VITVI_LOC100263422_OG-RAM1:0.0111356803)98:0.0108112700,Tc04_g004010_OG-RAM1:0.0453962623)100:0.0392268509,Ma06_g22250_OG-RAM1:0.0228437356)98:0.0134150448,(Os11g31100_OG-RAM1:0.1198592124,PHODA_LOC103708129_OG-RAM1:0.0334848161)62:0.0048963557)99:0.0528099408)99:0.1147535626)84:0.0462481500)100:0.1463292636,(AMBTR_LOC18441847_OG-RAD1-1:0.2060780581,(((((Cc04_complement_9518739..9520325__OG-RAD1-1:0.0612892913,Tc03_g014290_OG-RAD1-1:0.0486615191)94:0.0079791827,Tc02_g026050_OG-RAD1-1:0.1027011856)66:0.0289316701,VITVI_LOC100263271_OG-RAD1-1:0.0259699003)64:0.0183912928,(Ma08_g01100_OG-RAD1-1:0.0395516414,(Os01g67650_OG-RAD1-1:0.2272258558,PHODA_LOC103714497_OG-RAD1-1:0.0324442993)100:0.0230024842)100:0.0351377625)62:0.0106953468,(Cc11_g16400_OG-RAD1-1:0.1699994970,VITVI_LOC100256348_OG-RAD1-1:0.1381790039)66:0.0157012252)100:0.1152836746)100:0.1594369498)100:0.1687270113,VITVI_LOC100262121_OG-RAD1-2:0.0474270464)99:0.0348782400,Tc00_g064930_OG-RAD1-2:0.0665583326)94:0.0085047776,PHODA_LOC103711460_OG-RAD1-2:0.1341468476);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t gras_analysis.treefile -m "LG+G4{1.57219}" --length 132
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s secuencias_alineadas.faa-gb2.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s secuencias_alineadas.faa-gb2.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec  2 15:35:06 2026
+Total CPU time used: 1338.426571 seconds (0h:22m:18s)
+Total wall-clock time used: 460.4799829 seconds (0h:7m:40s)
+
